@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QQQ & SPY Options Intelligence</title>
+<style>
+:root{--navy:#0d1f36;--gold:#cda349;--ink:#16203a;--mute:#56607a;--line:#d5dae6;--paper:#f6f7fb;--green:#23803d;--red:#bd2c2c;--amber:#b4610f;--blue:#2f5be0;--slate:#4a5670}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Inter,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold);padding:28px 16px}.in{max-width:1080px;margin:auto}
+h1{font-size:clamp(24px,5vw,38px);margin:0;line-height:1.2}header p{color:#c3cce2;margin:8px 0 0}h2{margin:36px 0 6px;font-size:23px}main{padding:0 16px 48px}.note{color:var(--mute);margin:0 0 14px}
+.warn{display:inline-block;margin-top:14px;padding:6px 12px;border:1px solid var(--gold);border-radius:8px;color:#f4e3b8;font-weight:650;font-size:14px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.card{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:14px}
+.plan{text-align:left;cursor:pointer;font:inherit;color:inherit;width:100%}.plan[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.plan b{display:flex;justify-content:space-between;font-size:17px}.CALL b{color:var(--green)}.PUT b{color:var(--red)}
+dl{display:grid;grid-template-columns:auto auto;gap:2px 10px;margin:8px 0 0;font-size:14.5px}dt{color:var(--mute)}dd{margin:0;text-align:right;font-weight:650;font-variant-numeric:tabular-nums}
+.gate{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px}.gate small{display:block;color:var(--mute)}
+select,input{font:inherit;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:inherit}input{width:100%;margin-bottom:8px}
+#out{margin:14px 0 0;padding:16px;border-radius:12px;color:#fff;font-size:20px;font-weight:750;text-align:center;background:var(--amber)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.bar button{font:inherit;padding:8px 14px;border:1.5px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;color:inherit}.bar button[aria-pressed=true]{background:var(--navy);color:#fff}
+.scroll{max-height:460px;overflow:auto;background:#fff;border:1.5px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}th{position:sticky;top:0;background:var(--navy);color:#fff;text-align:left}td,th{padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f3f5fa}td:first-child{white-space:nowrap}code{overflow-wrap:anywhere}
+.s{font-weight:700;white-space:nowrap}.code{color:var(--green)}.partial{color:var(--amber)}.agent{color:var(--blue)}.designed{color:var(--slate)}img{width:100%;height:auto}footer{padding:22px 16px;text-align:center;color:var(--mute);font-size:14px}
+</style></head><body>
+<header><div class="in"><h1>QQQ &amp; SPY Options Intelligence</h1><p>Try the entry checks, then search the 120 modules and 131 formulas.</p><span class="warn">Every price here is invented. Nothing is live.</span></div></header>
+<main class="in">
+<h2>1. Choose a plan</h2><p class="note">Four plans, calculated by the Python package from an invented market.</p><div class="grid" id="plans"></div>
+<h2>2. Try the entry checks</h2><p class="note">Change a check and see the decision change. Checks marked "advice" do not block it.</p>
+<div class="bar"><button id="all">Pass everything</button><button id="reset">Back to pre-market</button></div><div class="grid" id="gates"></div><div id="out" role="status"></div>
+<h2>3. Search the system</h2><div class="bar"><button id="m" aria-pressed="true">Modules</button><button id="f" aria-pressed="false">Formulas</button></div>
+<input id="q" type="search" placeholder="Search, for example gamma or VWAP" aria-label="Search modules and formulas"><p class="note" id="count"></p><div class="scroll"><table id="t"></table></div>
+<h2>4. What is real today</h2><img src="images/12-readiness.svg" alt="Working code, AI agent steps, and parts that are designed only">
+</main><footer>© 2026 Satender Kumar. All rights reserved. Research only, not financial advice.</footer>
+<script>
+const D=/*DATA*/,$=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const L={code:'Tested code',partial:'Partly built',agent:'AI agent step',designed:'Designed only'},ADV=['tp1','risk_budget'];let plan=D.best,g={},mode='m';
+const P=()=>D.plans.find(p=>p.name===plan),fixed=()=>({tp1:P().r1>=1.3?'PASS':'FAIL',tp2:P().r2>=1.3?'PASS':'FAIL',risk_budget:'UNAVAILABLE'});
+function reset(){g=Object.fromEntries(D.gates.map(x=>[x.id,'PENDING']));if(P().structure==='FAIL')g.structure='FAIL';Object.assign(g,fixed())}
+function plans(){$('plans').innerHTML=D.plans.map(p=>`<button class="card plan ${p.name.split(' ')[1]}" aria-pressed="${p.name===plan}" data-p="${p.name}"><b><span>${p.name} ${p.strike}</span><span>Grade ${p.grade}</span></b><dl><dt>ETF trigger</dt><dd>${p.trigger.toFixed(2)}</dd><dt>ETF targets</dt><dd>${p.t1.toFixed(2)} / ${p.t2.toFixed(2)}</dd><dt>ETF stop</dt><dd>${p.stop.toFixed(2)}</dd><dt>Entry premium (est.)</dt><dd>$${p.entry.toFixed(2)}</dd><dt>Most to pay</dt><dd>$${p.maximum.toFixed(2)}</dd><dt>Reward</dt><dd>${p.r1}R / ${p.r2}R</dd></dl></button>`).join('')}
+function gates(){$('gates').innerHTML=D.gates.map(x=>{const a=ADV.includes(x.id),lock=['tp1','tp2','risk_budget'].includes(x.id);return `<label class="gate"><span>${esc(x.name)}${a?' (advice)':''}<small>${esc(x.pass)}</small></span>${lock?`<strong>${g[x.id]}</strong>`:`<select data-g="${x.id}">${['PENDING','PASS','FAIL'].map(o=>`<option${o===g[x.id]?' selected':''}>${o}</option>`).join('')}</select>`}</label>`}).join('');
+const n=D.gates.filter(x=>!ADV.includes(x.id)).map(x=>g[x.id]),bad=n.includes('FAIL'),ok=n.every(x=>x==='PASS');$('out').textContent=bad?'NO TRADE':ok?plan+' — every required check passed':'WAIT FOR CONFIRMATION';$('out').style.background=bad?'var(--red)':ok?'var(--green)':'var(--amber)'}
+function list(){const q=$('q').value.toLowerCase(),rows=(mode==='m'?D.modules:D.formulas).filter(r=>r.join(' ').toLowerCase().includes(q));$('count').textContent=rows.length+(mode==='m'?' modules':' formulas');
+$('t').innerHTML=(mode==='m'?'<tr><th>ID<th>Module<th>State<th>Note':'<tr><th>ID<th>Formula<th>Definition')+rows.map(r=>mode==='m'?`<tr><td>${r[0]}<td>${esc(r[1])}<td class="s ${r[3]}">${L[r[3]]}<td>${esc(r[4])}`:`<tr><td>${r[0]}<td>${esc(r[1])}<td><code>${esc(r[3])}</code>`).join('')}
+$('plans').onclick=e=>{const b=e.target.closest('[data-p]');if(b){plan=b.dataset.p;reset();plans();gates()}};$('gates').onchange=e=>{g[e.target.dataset.g]=e.target.value;gates()};
+$('all').onclick=()=>{D.gates.forEach(x=>g[x.id]='PASS');Object.assign(g,fixed());gates()};$('reset').onclick=()=>{reset();gates()};$('q').oninput=list;
+for(const k of 'mf')$(k).onclick=()=>{mode=k;for(const j of 'mf')$(j).setAttribute('aria-pressed',j===k);list()};reset();plans();gates();list();
+</script></body></html>

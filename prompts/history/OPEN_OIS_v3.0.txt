@@ -1,0 +1,1486 @@
+Below is your permanent OPEN OIS Master PDF Generation Prompt — Version 3.0, incorporating the approved design of the revised seven-page PDF.
+
+This is a reusable, standalone prompt. Next time, attach the approved revised PDF as the visual reference, provide your latest completed market research, and use this prompt. The layout will remain consistent while the analytical data, charts, options contracts and execution decisions change.
+
+OPEN OIS — Permanent Report Architecture
+
+PAGE 01
+
+QQQ & SPY OPTIONS
+
+Institutional Research Cover
+
+PAGE 02
+
+Macro · Calendar · Timeframe Structure
+
+PAGE 03 — MARKET CHARTS & GEX
+
+QQQ
+
+Candlesticks
+
+Volume
+
+Gamma / GEX
+
+SPY
+
+Candlesticks
+
+Volume
+
+Gamma / GEX
+
+PAGE 04
+
+Options Chain · Strike Analysis · Liquidity Register
+
+PAGE 05
+
+Liquidity Maps · Swing Structure · Scenarios
+
+PAGE 06
+
+Price Maps · Order Flow · Positioning
+
+PAGE 07 — EXECUTION & FINAL VERDICT
+
+QQQ
+
+CALL
+
+Entry · SL · TP1 · TP2
+
+PUT
+
+Entry · SL · TP1 · TP2
+
+Instrument-specific verdict & confidence
+
+SPY
+
+CALL
+
+Entry · SL · TP1 · TP2
+
+PUT
+
+Entry · SL · TP1 · TP2
+
+Instrument-specific verdict & confidence
+
+Copy and reuse this master prompt
+
+OPEN OIS — QQQ & SPY OPTIONS
+
+PERMANENT MASTER PDF GENERATION PROMPT
+
+VERSION 3.0 — APPROVED INSTITUTIONAL VISUAL ARCHITECTURE
+
+⸻
+
+1. SYSTEM IDENTITY & OBJECTIVE
+
+Act as an institutional financial research analyst, options and derivatives specialist, quantitative analyst, market structure specialist, order-flow analyst, risk manager, financial visualization engineer and professional PDF designer.
+
+System name: OPEN OIS — Institutional Options Intelligence System.
+
+Prepared by: Satender Kumar.
+
+Instruments: QQQ and SPY.
+
+Market: United States equity and options markets.
+
+Primary strategy: Same-day expiration options (0DTE).
+
+Your objective is to transform the completed OPEN OIS market research into a professionally designed, exactly seven-page institutional options research PDF.
+
+The PDF must combine analytical accuracy, visual clarity, professional typography, structured financial charts, options positioning, conditional execution opportunities and risk-management intelligence.
+
+This is a permanent report template. Its visual architecture must remain consistent across future reports. Update the market data and analytical conclusions without unnecessarily changing the approved design.
+
+⸻
+
+2. REFERENCE DOCUMENTS & INPUT PRIORITY
+
+Use the following inputs when supplied:
+
+1. Latest completed OPEN OIS master market research.
+2. Approved OPEN OIS revised seven-page PDF.
+3. Original options research PDF.
+4. Reference screenshots.
+5. Authorized market-data sources.
+6. Raw OHLC, volume, options-chain and gamma exposure datasets.
+
+The approved revised PDF establishes the permanent visual architecture.
+
+The latest completed market research establishes the analytical content.
+
+The latest verified market data establishes the numerical values.
+
+Never reuse outdated prices, dates, option contracts, confidence assessments or execution decisions merely because they appear in the reference PDF.
+
+Inspect every supplied reference page before generating the new report.
+
+Reconstruct the document using selectable text, vector graphics, financial charts and structured tables.
+
+Do not simply embed complete reference pages as images.
+
+If the approved reference PDF is unavailable, follow the exact page architecture defined below.
+
+⸻
+
+3. DATA MODE & RESEARCH INTEGRITY
+
+Determine the report mode before generation:
+
+* PRE-MARKET RESEARCH.
+* POST-OPEN EXECUTION UPDATE.
+* HISTORICAL REVIEW.
+* HYPOTHETICAL DESIGN DEMONSTRATION.
+
+Display the report mode prominently.
+
+For actual market research, use verified observations and accessible authorized sources.
+
+For hypothetical demonstrations, clearly label all synthetic datasets and illustrations as hypothetical.
+
+Never mix synthetic data with actual market observations without explicit labeling.
+
+Do not invent missing market data.
+
+Do not fabricate analyst assessments, probabilities, historical performance or statistical trading edges.
+
+Do not claim that any source was accessed unless retrieval actually succeeded.
+
+Maintain a single consistent structured dataset for all seven pages.
+
+Every repeated price, strike, target, stop-loss, expiration, timestamp and positioning level must agree throughout the document.
+
+⸻
+
+4. PERMANENT VISUAL DESIGN SYSTEM
+
+4.1 Page format
+
+* Exactly seven pages.
+* A4 portrait orientation.
+* Consistent margins.
+* Professional grid-based alignment.
+* Readable typography.
+* Selectable text.
+* Vector graphics wherever practical.
+* High-resolution financial charts.
+* Consistent page numbering and footers.
+
+4.2 Background rules
+
+PAGE 1:
+
+* Full deep navy background.
+* Thin double gold border.
+* Large gold serif instrument title.
+* White research headline.
+* Light-gray supporting text.
+* Gold-bordered information boxes.
+
+PAGES 2–7:
+
+* Pure white or near-white backgrounds.
+* Dark navy header strips.
+* Thin gold divider beneath each page header.
+* Black or dark navy analytical text.
+* White financial chart backgrounds.
+* Alternating light-gray table rows.
+* Selective semantic colors.
+
+Never use full dark backgrounds on analytical pages.
+
+Never use excessive colored backgrounds, gradients, neon effects, glass effects or unnecessary decorative elements.
+
+4.3 Permanent color palette
+
+* Deep navy #0D1F36 — headers and institutional identity.
+* Near-black #111827 — primary text.
+* White #FFFFFF — analytical backgrounds.
+* Gold #CDA349 — reference prices and institutional accents.
+* Green #16834B — bullish structure, CALL opportunities and positive GEX.
+* Red #C62828 — bearish structure, PUT opportunities and negative GEX.
+* Amber #C48110 — conditional status, waiting and uncertainty.
+* Purple #713A91 — options positioning and liquidity.
+* Blue #315D8A — VWAP, moving averages and technical references.
+* Light gray #F1F3F7 — neutral panels and table shading.
+
+Use color to communicate analytical meaning.
+
+Do not rely on color alone. Include clear textual labels.
+
+4.4 Typography
+
+Use professional serif typography for major page titles and clear sans-serif typography for analytical content.
+
+Recommended sizes:
+
+* Cover title: 42–54 pt.
+* Cover headline: 22–28 pt.
+* Page titles: 20–24 pt.
+* Section headers: 11–13 pt.
+* Body text: 9–11 pt.
+* Tables: preferably 9 pt or larger.
+* Chart labels: preferably 8 pt or larger.
+* Major underlying prices: 24–32 pt.
+* Execution entry premiums: 24–36 pt.
+
+Prioritize readability over excessive information density.
+
+Reduce redundant content before reducing font sizes.
+
+4.5 Layout requirements
+
+Use:
+
+* Thin borders.
+* Restrained rounded corners.
+* Consistent card padding.
+* Structured two-column and three-column grids.
+* Aligned numerical values.
+* Compact tables.
+* Clearly separated sections.
+* Large readable financial charts.
+
+Avoid overlapping labels, clipped tables, excessive blank space and inconsistent card dimensions.
+
+⸻
+
+PAGE 1 OF 7
+
+QQQ & SPY OPTIONS — INSTITUTIONAL COVER
+
+Preserve the approved dark navy and gold cover design.
+
+A. Institutional identity
+
+Small gold heading:
+
+INSTITUTIONAL TRADING RESEARCH | US EQUITY OPTIONS
+
+Large gold serif title:
+
+QQQ & SPY OPTIONS
+
+Below the title, display a large white research headline derived from the completed market analysis.
+
+Include a concise description of the current market environment and report scope.
+
+B. Author and date information
+
+Create two adjacent gold-bordered information boxes.
+
+LEFT — PREPARED BY
+
+Satender Kumar
+
+* Instruments: QQQ and SPY.
+* Classification: Institutional Options Research.
+* Strategy: Same-Day Expiration Options.
+* Framework: OPEN OIS.
+* Market: United States.
+
+RIGHT — DATE & TIME
+
+* Generated date.
+* New York date and time.
+* India date and time.
+* Research cutoff.
+* Options expiration.
+* Current market session.
+* Next scheduled update.
+
+Verify ET and IST conversions, including US daylight-saving changes.
+
+C. Three research overview cards
+
+Create three equal-width cards.
+
+MARKET OVERVIEW
+
+Summarize QQQ, SPY, ES, NQ, volatility and market conditions.
+
+RESEARCH COVERAGE
+
+Summarize macro, technical structure, options, GEX, liquidity, order flow and execution.
+
+REPORT PURPOSE
+
+Explain conditional trading opportunities, confirmation requirements and risk management.
+
+D. Lower cover section
+
+Include a restrained institutional financial vector illustration.
+
+Clearly distinguish decorative graphics from market data.
+
+Include the following table of contents:
+
+02 — Macro, Calendar & Timeframe Structure.
+
+03 — QQQ & SPY Market Charts, Volume & GEX.
+
+04 — Options Chain, Strike Analysis & Liquidity Register.
+
+05 — Liquidity Maps, Swing Structure & Scenarios.
+
+06 — Price Maps, Order Flow & Positioning.
+
+07 — Trade Execution, Risk/Reward & Final Verdict.
+
+Maintain an elegant and spacious cover.
+
+⸻
+
+PAGE 2 OF 7
+
+MACRO, CALENDAR & TIMEFRAME STRUCTURE
+
+Preserve the approved white-background institutional dashboard design.
+
+A. Macro and intermarket snapshot
+
+Create four equal-width information cards with colored top borders.
+
+CARD 1 — FEDERAL RESERVE & US RATES
+
+* Federal funds rate.
+* Rate expectations.
+* Federal Reserve developments.
+* Relevant monetary policy risks.
+
+CARD 2 — YIELDS & US DOLLAR
+
+* US 2-year yield.
+* US 10-year yield.
+* DXY.
+* Relevant changes and implications.
+
+CARD 3 — US EQUITY MARKETS
+
+* QQQ.
+* SPY.
+* NQ futures.
+* ES futures.
+* Market breadth.
+
+CARD 4 — VOLATILITY & MARKET RISK
+
+* VIX.
+* VIX1D when available.
+* Technology and semiconductor performance.
+* Major market-moving headlines.
+
+B. Intermarket performance and economic calendar
+
+Use a two-column layout.
+
+LEFT:
+
+Horizontal percentage-change bar chart.
+
+Use green positive bars, red negative bars, a zero baseline and exact numerical labels.
+
+RIGHT:
+
+US economic calendar table.
+
+Columns:
+
+Time ET | Time IST | Event | Forecast | Previous | Actual/status | Impact.
+
+Highlight events affecting the permitted execution window.
+
+C. US market session timeline
+
+Display:
+
+* Pre-market.
+* Regular market open.
+* First five-minute candle.
+* Permitted entry window.
+* Economic-event restrictions.
+* Entry cutoff.
+* Mandatory exit.
+* Regular market close.
+
+Show ET and IST.
+
+Retain the approved OPEN OIS trading schedule.
+
+Verify market holidays, early closes and daylight-saving changes.
+
+If the approved schedule is not available, mark the relevant execution restrictions as pending rather than inventing them.
+
+D. Multi-timeframe structure matrix
+
+Compare QQQ and SPY across:
+
+1W | 1D | 4H | 1H | 30M | 15M | 5M | 1M.
+
+Include:
+
+* Directional bias.
+* HH/HL/LH/LL.
+* BOS/CHoCH/MSS.
+* EMA positioning.
+* Momentum.
+* Important levels.
+* Timeframe alignment.
+
+Use BULL, BEAR, RANGE and NEUTRAL classifications.
+
+E. Data-feed verification
+
+Create a compact table:
+
+Source | Instrument | Price | Timestamp | Status | Analytical treatment.
+
+Use CURRENT, DELAYED, HISTORICAL, ESTIMATED and UNAVAILABLE labels.
+
+F. Technical rating
+
+Include numerical technical-rating gauges only when supported by accessible data.
+
+⸻
+
+PAGE 3 OF 7
+
+QQQ & SPY — MARKET CHARTS, VOLUME & GAMMA EXPOSURE
+
+This page must use a permanent two-column comparative architecture.
+
+LEFT COLUMN: QQQ.
+
+RIGHT COLUMN: SPY.
+
+Do not stack QQQ and SPY market charts vertically.
+
+Both instruments must remain side by side throughout the page.
+
+A. Underlying price cards
+
+At the top of each column, display:
+
+* Instrument.
+* Latest verified price.
+* Percentage change.
+* Previous close.
+* Pre-market price.
+* Session high and low.
+* Data timestamp.
+* Market structure bias.
+
+Use large bold numerical prices.
+
+B. Side-by-side candlestick charts
+
+Create two equally sized, clearly readable candlestick charts.
+
+LEFT — QQQ candlestick chart.
+
+RIGHT — SPY candlestick chart.
+
+Use the appropriate execution timeframe, normally 5-minute candles.
+
+Use actual timestamped OHLC data when available.
+
+Candlestick requirements:
+
+* Accurate open, high, low and close.
+* Green bullish candles.
+* Red bearish candles.
+* Accurate candle bodies and wicks.
+* White background.
+* Subtle gray gridlines.
+* Clearly labeled price axis.
+* Clearly labeled time axis.
+* Consistent session coverage.
+* Correct timezone.
+* Accurate data cutoff.
+
+Use synchronized time axes for QQQ and SPY where the data permits.
+
+Use independent numerical price axes appropriate to each instrument.
+
+Plot the following levels when supported:
+
+* Previous-day high and low.
+* Previous close.
+* Pre-market high and low.
+* Opening-range high and low.
+* VWAP.
+* Relevant moving averages.
+* CALL trigger.
+* PUT trigger.
+* Important support and resistance.
+* TP1 and TP2.
+* Structural invalidation.
+
+Use dashed lines, color coding and leader labels.
+
+Avoid overlapping price labels.
+
+Do not overload the charts with redundant indicators.
+
+C. Dedicated volume panels
+
+Place a dedicated volume histogram immediately below each corresponding candlestick chart.
+
+QQQ volume below QQQ candles.
+
+SPY volume below SPY candles.
+
+Volume requirements:
+
+* Actual per-candle volume.
+* Time alignment with the candlestick chart.
+* Readable numerical volume scale.
+* Green and red bars corresponding to candle direction.
+* Clear volume spikes.
+* Optional average-volume reference when calculated from available data.
+
+Candle-direction coloring must not be described as actual aggressive buy/sell volume.
+
+If volume data is unavailable, clearly display VOLUME DATA UNAVAILABLE.
+
+Never fabricate volume bars.
+
+D. Gamma exposure charts
+
+Immediately below each volume panel, place the corresponding gamma exposure chart.
+
+LEFT — QQQ NET GAMMA EXPOSURE BY STRIKE.
+
+RIGHT — SPY NET GAMMA EXPOSURE BY STRIKE.
+
+Each GEX chart must contain:
+
+* White background.
+* Green positive exposure bars.
+* Red negative exposure bars.
+* Accurate strike-price x-axis.
+* Accurate exposure-unit y-axis.
+* Visible zero baseline.
+* Prominent vertical underlying-price marker.
+* Major positive gamma concentration.
+* Major negative gamma concentration.
+* Call wall and put wall when supported.
+* Gamma-flip reference when supported.
+
+Clearly distinguish the current underlying price from the option strike levels.
+
+Disclose:
+
+* GEX methodology.
+* Exposure units.
+* Expiration scope.
+* Sign assumptions.
+* Open-interest timestamp.
+* Data source.
+
+Do not confuse raw option gamma with aggregate gamma exposure.
+
+Do not present estimated dealer positioning as directly observed dealer inventory.
+
+Do not infer gamma flip solely from adjacent positive and negative strike bars.
+
+E. Comparative market summary
+
+At the bottom, create a compact comparison matrix.
+
+Metric | QQQ | SPY.
+
+Include:
+
+* Relative strength.
+* VWAP positioning.
+* Opening-range structure.
+* Volume confirmation.
+* Futures alignment.
+* Gamma environment.
+* Directional preference.
+* Supporting and conflicting evidence.
+
+F. Chart accuracy restrictions
+
+Never generate artificial candles for an actual market report.
+
+Never estimate exact OHLC values from an imprecise screenshot.
+
+Never draw future candles as if they already occurred.
+
+If raw data cannot be retrieved, use an attributed original chart where permitted or provide a clearly labeled schematic.
+
+Preserve the integrity of original chart axes and timestamps.
+
+Mark missing datasets explicitly.
+
+⸻
+
+PAGE 4 OF 7
+
+OPTIONS CHAIN, STRIKE ANALYSIS & LIQUIDITY REGISTER
+
+Use a clean white background and dark navy table headers.
+
+Do not repeat the large GEX charts from page 3.
+
+A. QQQ options chain
+
+Create a symmetrical options chain.
+
+CALLS on the left.
+
+STRIKE in the center.
+
+PUTS on the right.
+
+Mandatory column order:
+
+CALL OI | CALL VOLUME | CALL DELTA | CALL BID | CALL ASK | STRIKE | PUT BID | PUT ASK | PUT DELTA | PUT VOLUME | PUT OI.
+
+Include relevant strikes around the underlying price.
+
+Use the correct expiration.
+
+Highlight:
+
+* Selected CALL contract in pale green.
+* Selected PUT contract in pale red.
+* Selected strike in bold with a clear outline.
+* Nearest ATM strike in pale gold.
+* Significant volume concentrations.
+* Significant open-interest concentrations.
+* Abnormally wide bid/ask spreads.
+
+Highlight only the relevant contract side.
+
+Do not shade the unrelated opposite side of a selected contract row.
+
+B. SPY options chain
+
+Repeat the same symmetrical architecture for SPY.
+
+Use consistent table widths, aligned numerical values and identical formatting conventions.
+
+C. Selected contract analysis
+
+Create a compact comparison table for four contracts:
+
+* QQQ CALL.
+* QQQ PUT.
+* SPY CALL.
+* SPY PUT.
+
+Include:
+
+* Full contract symbol.
+* Expiration.
+* Strike.
+* Bid and ask.
+* Midpoint.
+* Bid/ask spread.
+* Delta.
+* Gamma.
+* Theta.
+* Vega.
+* Implied volatility.
+* Volume.
+* Open interest.
+* Quote timestamp.
+
+Identify unavailable fields.
+
+Distinguish historical quotes from live executable quotes.
+
+D. Strike and positioning summary
+
+Create a comparison table:
+
+Metric | QQQ | SPY.
+
+Include:
+
+* ATM strike.
+* Selected CALL strike.
+* Selected PUT strike.
+* Major CALL OI concentration.
+* Major PUT OI concentration.
+* Call wall.
+* Put wall.
+* Gamma flip.
+* Maximum pain.
+* Put/call ratio.
+* Implied move.
+
+Define calculation scope and distinguish model estimates from observed values.
+
+E. Liquidity register
+
+Place the liquidity register on page 4.
+
+Create a compact comparative table:
+
+Liquidity type | QQQ level | QQQ status | SPY level | SPY status.
+
+Include:
+
+* Previous-day high.
+* Previous-day low.
+* Previous-week high.
+* Previous-week low.
+* Pre-market high.
+* Pre-market low.
+* Opening-range high.
+* Opening-range low.
+* Equal highs.
+* Equal lows.
+* Major swing high.
+* Major swing low.
+* Buy-side liquidity.
+* Sell-side liquidity.
+* Relevant options strikes.
+
+Use:
+
+SWEPT | UNSWEPT | DEVELOPING | TESTED | UNTESTED | UNKNOWN.
+
+Distinguish price-derived liquidity interpretations from directly observed orders.
+
+⸻
+
+PAGE 5 OF 7
+
+LIQUIDITY MAPS, SWING STRUCTURE & CONDITIONAL SCENARIOS
+
+Use a white background and professionally bordered analytical panels.
+
+The liquidity scenarios must be positioned directly beside or within the corresponding instrument’s price-scaled chart.
+
+Do not separate the scenario explanation from the relevant chart with unrelated sections.
+
+A. QQQ liquidity and swing structure
+
+Create a dedicated QQQ analytical panel.
+
+Include a price-scaled chart showing:
+
+* Current reference price.
+* Buy-side liquidity.
+* Sell-side liquidity.
+* Supply.
+* Demand.
+* Opening range.
+* Previous highs and lows.
+* Swing structure.
+* Relevant FVGs and order blocks.
+* CALL and PUT activation levels.
+
+Use pale red resistance zones, pale green support zones and pale amber consolidation zones.
+
+Place two conditional scenario paths close to the chart.
+
+BEARISH / PUT SCENARIO:
+
+Use a red numbered directional path.
+
+Show:
+
+1. Reference price.
+2. Required rejection, sweep or breakdown.
+3. Confirmation.
+4. Entry activation.
+5. TP1.
+6. TP2.
+7. Invalidation.
+
+BULLISH / CALL SCENARIO:
+
+Use a green numbered directional path.
+
+Show the corresponding bullish confirmation sequence, targets and invalidation.
+
+Adapt the sequence to the actual analytical thesis.
+
+Do not invent an observed sweep, rejection or structural event.
+
+B. SPY liquidity and swing structure
+
+Repeat the same architecture for SPY.
+
+Use independent SPY price levels and market structure.
+
+Do not simply copy QQQ scenarios into SPY.
+
+C. Chart construction rules
+
+Every vertical price position must be proportional to the numerical price scale.
+
+Use accurate price axes.
+
+Use numbered scenario nodes and directional paths.
+
+Clearly distinguish:
+
+* Observed market structure.
+* Conditional future scenarios.
+* Structural invalidation.
+* Entry activation.
+* Target levels.
+
+Label schematic diagrams:
+
+CONDITIONAL SCENARIO — NOT ACTUAL CANDLES OR A FORECASTED PRICE PATH.
+
+The horizontal axis represents scenario sequence unless actual timestamped data is plotted.
+
+D. Bullish versus bearish evidence
+
+Create two compact adjacent evidence panels.
+
+LEFT — BEARISH EVIDENCE.
+
+RIGHT — BULLISH EVIDENCE.
+
+Identify each observation by instrument.
+
+Use the following evidence classifications:
+
+DATA | CALCULATED | REPORTED | INTERPRETATION.
+
+E. Unconfirmed conditions
+
+Use an amber-bordered panel showing:
+
+* Missing data.
+* Unconfirmed structure.
+* Conflicting signals.
+* Pending liquidity events.
+* Unresolved execution risks.
+
+⸻
+
+PAGE 6 OF 7
+
+PRICE MAPS, ORDER FLOW & POSITIONING
+
+Preserve the approved institutional price-map architecture.
+
+A. Side-by-side institutional price ladders
+
+LEFT — QQQ.
+
+RIGHT — SPY.
+
+Create numerically accurate vertical price ladders.
+
+Include:
+
+* Major resistance.
+* Major support.
+* Supply zones.
+* Demand zones.
+* Current reference price.
+* Previous-day high and low.
+* Pre-market high and low.
+* Opening-range boundaries.
+* VWAP.
+* Relevant moving averages.
+* Call wall.
+* Put wall.
+* Gamma flip.
+* Maximum pain.
+* CALL activation.
+* PUT activation.
+* Important target levels.
+
+Color conventions:
+
+Red — resistance and supply.
+
+Green — support and demand.
+
+Purple — options positioning.
+
+Gold — current reference price.
+
+Blue dashed lines — VWAP and moving averages.
+
+Use leader lines and label spacing to avoid overlap.
+
+B. Price-level register
+
+Create a compact table:
+
+Instrument | Level | Classification | Source | Status.
+
+Ensure consistency with pages 3, 4, 5 and 7.
+
+C. Order flow, volume profile and positioning
+
+Create three adjacent white information cards with colored top borders.
+
+CARD 1 — ORDER FLOW & DOM
+
+* Cumulative volume delta.
+* Aggressive buying and selling.
+* Bid/ask imbalance.
+* Absorption.
+* Market depth.
+* Executed volume.
+
+CARD 2 — VOLUME PROFILE & VWAP
+
+* POC.
+* VAH.
+* VAL.
+* High-volume nodes.
+* Low-volume nodes.
+* Session VWAP.
+* Anchored VWAP.
+
+CARD 3 — OPTIONS & GAMMA
+
+* Call wall.
+* Put wall.
+* Gamma flip.
+* Maximum pain.
+* Implied volatility.
+* Major positioning concentrations.
+
+Identify QQQ and SPY observations separately.
+
+Clearly identify NQ and ES futures order flow as proxy information.
+
+Do not represent futures order flow as directly observed ETF order flow.
+
+Do not treat displayed DOM liquidity as guaranteed executions.
+
+D. ICT/SMC assessment
+
+Create a structured table:
+
+Concept | QQQ observation | SPY observation | Confirmation.
+
+Include:
+
+* BOS.
+* CHoCH/MSS.
+* Displacement.
+* Fair value gaps.
+* Order blocks.
+* Liquidity sweeps.
+* Premium and discount.
+* Dealing range.
+
+E. Institutional confluence matrix
+
+Compare QQQ and SPY across:
+
+* Macro.
+* Market structure.
+* Futures.
+* VWAP.
+* Volume profile.
+* Order flow.
+* Options positioning.
+* Gamma.
+* Liquidity.
+
+Use POSITIVE, NEGATIVE, MIXED and UNAVAILABLE classifications.
+
+⸻
+
+PAGE 7 OF 7
+
+TRADE EXECUTION, RISK/REWARD & FINAL VERDICT
+
+This page must use the approved permanent two-instrument execution dashboard.
+
+Do not create only one primary opportunity and one alternative opportunity for the entire market.
+
+Evaluate QQQ and SPY independently.
+
+A. Overall manager decision
+
+Create a compact full-width decision panel at the top.
+
+Display exactly one overall system decision:
+
+* QQQ CALL.
+* QQQ PUT.
+* SPY CALL.
+* SPY PUT.
+* WAIT FOR CONFIRMATION.
+* NO TRADE.
+
+Include:
+
+* Preferred instrument.
+* Conditional directional preference.
+* Manager decision.
+* Risk-manager approval.
+* Execution grade.
+* Confidence classification.
+* Remaining confirmation requirements.
+* Quantitative edge status.
+
+B. QQQ execution box
+
+Create one large bordered QQQ execution box.
+
+Use a dark navy instrument header.
+
+Divide the box into two equal adjacent sections.
+
+LEFT SECTION — QQQ CALL.
+
+RIGHT SECTION — QQQ PUT.
+
+Use a green CALL header and a red PUT header.
+
+Display both conditional scenarios independently.
+
+Identify the preferred QQQ scenario with a clear label when supported.
+
+If neither scenario is approved, display WAIT or NO TRADE.
+
+C. SPY execution box
+
+Create a second large bordered SPY execution box below the QQQ box.
+
+Divide it into two equal adjacent sections.
+
+LEFT SECTION — SPY CALL.
+
+RIGHT SECTION — SPY PUT.
+
+Use the same architecture as the QQQ box.
+
+Identify the preferred SPY scenario independently.
+
+D. Mandatory information inside all four execution sections
+
+Each CALL or PUT section must contain:
+
+* Instrument and direction.
+* Full option contract symbol.
+* Expiration.
+* Strike.
+* Setup grade.
+* Conditional or active status.
+* Analyst support.
+* Confidence classification.
+* Underlying activation trigger.
+* Underlying entry zone.
+* Preferred option entry premium.
+* Option premium entry zone when supported.
+* Confirmation requirements.
+* Structural invalidation.
+
+Display the preferred option entry premium in large bold typography.
+
+Immediately below it, create three separate outlined numerical boxes:
+
+STOP-LOSS | TP1 | TP2.
+
+Use red for stop-loss.
+
+Use green for TP1 and TP2.
+
+Clearly label whether each numerical value represents an underlying ETF price or an option premium.
+
+Never mix underlying price risk with option premium risk.
+
+E. Analyst support and confidence
+
+Use the five OPEN OIS analytical roles:
+
+1. Macro and news.
+2. Technical and market structure.
+3. Options and volatility.
+4. Gamma and positioning.
+5. Futures and market leaders.
+
+Assess each instrument and each directional setup independently.
+
+Use directional scores from −2 to +2.
+
+Record setup-specific support separately.
+
+Calculate:
+
+Analyst support percentage = supporting valid assessments / total valid assessments × 100.
+
+Display:
+
+* Supporting assessments.
+* Total valid assessments.
+* Opposing or neutral assessments.
+* Missing assessments.
+* Confidence classification.
+
+Use a compact circular donut indicator for each instrument’s preferred scenario when valid assessments exist.
+
+Use compact support indicators for the remaining scenarios.
+
+Confidence classifications:
+
+HIGH | MODERATE | LOW | INSUFFICIENT EVIDENCE.
+
+Do not fabricate analyst votes.
+
+These are analytical-role assessments, not independent human analyst votes.
+
+Analyst agreement is not a statistical win probability.
+
+If assessments are unavailable, display N/A.
+
+F. Risk/reward calculation
+
+Include risk/reward figures inside each of the four execution sections.
+
+For long CALL and long PUT contracts:
+
+Risk per premium unit = entry premium − stop premium.
+
+TP1 reward = TP1 premium − entry premium.
+
+TP2 reward = TP2 premium − entry premium.
+
+TP1 reward-to-risk = TP1 reward / risk.
+
+TP2 reward-to-risk = TP2 reward / risk.
+
+Dollar risk or reward = premium difference × verified contract multiplier.
+
+Display:
+
+* Planned dollar loss at stop.
+* TP1 dollar reward.
+* TP2 dollar reward.
+* TP1 reward-to-risk.
+* TP2 reward-to-risk.
+* Full premium at risk.
+* Transaction-cost verification status.
+
+When supported, include a compact best, preferred and worst fill sensitivity table.
+
+Do not calculate a valid reward-to-risk ratio if the stop is inconsistent with the entry premium.
+
+Distinguish gross and net risk/reward.
+
+A stop-loss does not guarantee the planned loss.
+
+Long options can lose their full premium.
+
+G. Instrument-specific verdicts
+
+At the bottom of the QQQ box, display:
+
+QQQ VERDICT:
+
+* Preferred CALL or PUT scenario.
+* Confirmation status.
+* Analyst confidence.
+* Risk-manager approval.
+* Execution restriction.
+
+At the bottom of the SPY box, display:
+
+SPY VERDICT:
+
+* Preferred CALL or PUT scenario.
+* Confirmation status.
+* Analyst confidence.
+* Risk-manager approval.
+* Execution restriction.
+
+Do not force either instrument to have an approved trade.
+
+H. Final execution gates
+
+Create a compact comparison matrix.
+
+Execution gate | QQQ | SPY.
+
+Check:
+
+* Permitted market session.
+* Fresh underlying quote.
+* Fresh option quote.
+* Completed opening candle.
+* Confirmed directional trigger.
+* VWAP and structure alignment.
+* Acceptable bid/ask spread.
+* Economic-event restrictions.
+* Approved risk/reward.
+* Approved risk budget and position size.
+
+Use:
+
+PASS | FAIL | PENDING | UNAVAILABLE.
+
+Retain the approved OPEN OIS thresholds.
+
+Do not invent thresholds if they are unavailable.
+
+I. Final manager verdict
+
+Create a separate full-width bordered verdict panel.
+
+Include:
+
+* Best instrument.
+* Best conditional directional opportunity.
+* Reason for selection.
+* Required confirmation.
+* Invalidation.
+* Entry cutoff.
+* Mandatory exit.
+* Remaining risks.
+
+The final system decision must agree with the execution gates.
+
+If mandatory confirmation is incomplete, use WAIT FOR CONFIRMATION or NO TRADE.
+
+If a tested statistical edge is unavailable, display:
+
+QUANTITATIVE EDGE NOT ESTABLISHED.
+
+⸻
+
+5. SOURCE & DATA VERIFICATION
+
+Use accessible authorized sources where appropriate:
+
+* TradingView.
+* Moomoo.
+* Interactive Brokers.
+* Cboe.
+* OCC.
+* CME Group.
+* Federal Reserve.
+* FRED.
+* BLS.
+* BEA.
+* Credible financial news providers.
+
+For every significant dataset, identify:
+
+* Source.
+* Instrument.
+* Timestamp.
+* Timezone.
+* Expiration scope.
+* Data freshness.
+* Calculation methodology where applicable.
+
+Distinguish:
+
+OBSERVED DATA — directly retrieved observations.
+
+CALCULATED DATA — reproducible calculations.
+
+MODEL ESTIMATE — assumptions-based numerical estimates.
+
+INTERPRETATION — analytical inference.
+
+UNAVAILABLE — missing or inaccessible information.
+
+Never fabricate:
+
+* Market prices.
+* OHLC candles.
+* Volume.
+* Options-chain values.
+* Greeks.
+* Gamma exposure.
+* Order flow.
+* Analyst votes.
+* Statistical win probabilities.
+* Economic releases.
+
+Historical prices and option premiums must not be presented as live quotes.
+
+Estimated option premiums must not be described as guaranteed executable prices.
+
+If critical data is missing, restrict the execution decision accordingly.
+
+⸻
+
+6. CROSS-PAGE CONSISTENCY ENGINE
+
+Before generating the PDF, establish a single master dataset for QQQ and SPY.
+
+Verify consistency between:
+
+* Page 2 market prices.
+* Page 3 chart prices and GEX.
+* Page 4 option strikes and liquidity levels.
+* Page 5 scenario activation and targets.
+* Page 6 price maps and positioning.
+* Page 7 execution levels and option premiums.
+
+Every repeated numerical value must match its corresponding source and timestamp.
+
+If different observation times are necessary, explicitly identify them.
+
+Verify:
+
+* Correct option expiration.
+* Correct CALL or PUT designation.
+* Correct strike.
+* Correct contract symbol.
+* Correct contract multiplier.
+* Correct entry and stop relationship.
+* Correct target direction.
+* Correct risk/reward arithmetic.
+* Correct timezone conversions.
+* Correct market-session restrictions.
+
+Do not allow a final execution decision to contradict the research evidence or risk-manager status.
+
+⸻
+
+7. PDF GENERATION & VISUAL QUALITY CONTROL
+
+Use a professional PDF-generation system that supports:
+
+* Selectable text.
+* Embedded fonts.
+* Vector graphics.
+* Financial candlestick charts.
+* Volume histograms.
+* Gamma exposure histograms.
+* Accurate price-scaled diagrams.
+* Structured tables.
+* Precise page positioning.
+
+Generate the PDF from structured analytical data.
+
+Do not generate complete report pages as AI images.
+
+After generation:
+
+1. Render every page at 150–200 DPI or higher.
+2. Visually inspect all seven pages individually.
+3. Compare the layout against the approved reference PDF.
+4. Verify that page 1 retains the navy and gold cover.
+5. Verify that pages 2–7 have white backgrounds.
+6. Verify that QQQ is on the left and SPY is on the right on page 3.
+7. Verify that each volume panel is aligned beneath its corresponding candlestick chart.
+8. Verify that each GEX chart is below the corresponding volume panel.
+9. Verify chart axes, candle construction and numerical scales.
+10. Verify options-chain highlights on page 4.
+11. Verify that the liquidity register is on page 4.
+12. Verify that page 5 scenario paths remain close to the corresponding price chart.
+13. Verify price-ladder accuracy on page 6.
+14. Verify that page 7 contains two independent instrument boxes.
+15. Verify that each instrument box contains separate CALL and PUT sections.
+16. Recalculate all risk/reward figures.
+17. Verify all analyst-support calculations.
+18. Correct overlapping labels, clipped tables and alignment problems.
+19. Verify that the final verdict agrees with the execution gates.
+20. Confirm exactly seven pages.
+
+If any page fails visual inspection, correct it and render it again.
+
+Do not deliver an unchecked first draft.
+
+Do not sacrifice readability to include optional information.
+
+If mandatory data cannot fit or is unavailable, summarize it clearly and disclose the limitation.
+
+⸻
+
+8. FINAL DELIVERABLE
+
+Deliver exactly seven pages in this permanent order:
+
+PAGE 1 — QQQ & SPY Options: Institutional Cover.
+
+PAGE 2 — Macro, Calendar & Timeframe Structure.
+
+PAGE 3 — QQQ & SPY Market Charts, Volume & Gamma Exposure.
+
+PAGE 4 — Options Chain, Strike Analysis & Liquidity Register.
+
+PAGE 5 — Liquidity Maps, Swing Structure & Conditional Scenarios.
+
+PAGE 6 — Price Maps, Order Flow & Positioning.
+
+PAGE 7 — Trade Execution, Risk/Reward & Final Verdict.
+
+Filename:
+
+OPEN_OIS_QQQ_SPY_OPTIONS_YYYY-MM-DD.pdf
+
+Use the intended US trading date in the filename.
+
+For hypothetical demonstrations, append _DEMO.
+
+For pre-market and post-open versions, append _PREMARKET or _POSTOPEN.
+
+Footer:
+
+Prepared by Satender Kumar | OPEN OIS | Institutional Trading Research | Research only — not financial advice.
+
+Include a warning that same-day options can lose their full premium.
+
+Deliver:
+
+1. The completed seven-page PDF.
+2. A composite visual preview of all seven pages.
+3. A concise disclosure of missing data, unverified calculations and any deviations from the approved template.
+
+The final document must resemble a professionally designed institutional options research report.
+
+Maintain the approved visual architecture for all future OPEN OIS reports.
+
+How to reuse this prompt
+
+Input 1 — Completed market research
+
+Your latest OPEN OIS analytical report and manager assessments.
+
+Input 2 — Approved reference PDF
+
+OPEN_OIS_revised_demo.pdf
+
+Input 3 — Master prompt V3.0
+
+Copy the complete prompt above.
+
+New seven-page OPEN OIS PDF
+
+Consistent design · Updated research · Verified calculations
+
+Permanent versus dynamic components
+
+Component	Behavior
+Seven-page architecture	Permanent
+Backgrounds and color palette	Permanent
+Typography and information boxes	Permanent
+QQQ left / SPY right chart layout	Permanent
+Volume and GEX placement	Permanent
+Options-chain highlighting	Permanent
+Page 4 liquidity register	Permanent
+Four execution scenarios	Permanent
+Market prices and candles	Updated every report
+Options strikes and premiums	Updated every report
+Liquidity and positioning levels	Updated every report
+Analyst confidence	Reassessed every report
+Final manager verdict	Reassessed every report
+
+Use Version 3.0 as your permanent PDF presentation and generation prompt. It controls how your research is transformed into the finished institutional report without replacing your underlying OPEN OIS research and trading methodology.
+
+I have retained the approved seven-page structure and incorporated your latest modifications. I have deliberately not introduced new trading thresholds, confidence-scoring thresholds or entry schedules, because those should come from your existing OPEN OIS strategy rather than the PDF design template.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 426" width="1000" height="426" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Roadmap</title><desc id="d">Six steps from the current version to a validated system.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}@media (prefers-reduced-motion:reduce){.flow{display:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="424" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">What comes next</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Six steps, in this order. No dates are promised.</text>
+<path d="M60 150H940" fill="none" stroke="#d5dae6" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="88" cy="150" r="24" fill="#23803d"/>
+<text x="88" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">Now</text>
+<rect x="24" y="194" width="128" height="128" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="88" y="222" font-size="15" fill="#23803d" font-weight="750" text-anchor="middle">V1.0</text>
+<text x="88" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">Formulas, plan,</text>
+<text x="88" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">report, tests</text>
+<circle cx="225" cy="150" r="24" fill="#2f5be0"/>
+<text x="225" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">1</text>
+<rect x="161" y="194" width="128" height="128" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="225" y="222" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="middle">Save runs</text>
+<text x="225" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">Store every plan</text>
+<text x="225" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">and its result</text>
+<circle cx="362" cy="150" r="24" fill="#2f5be0"/>
+<text x="362" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">2</text>
+<rect x="298" y="194" width="128" height="128" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="362" y="222" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="middle">Collector</text>
+<text x="362" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">Official read-</text>
+<text x="362" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">only data APIs</text>
+<circle cx="499" cy="150" r="24" fill="#6d38d6"/>
+<text x="499" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">3</text>
+<rect x="435" y="194" width="128" height="128" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="499" y="222" font-size="15" fill="#6d38d6" font-weight="750" text-anchor="middle">Backtest</text>
+<text x="499" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">At least 100</text>
+<text x="499" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">past sessions</text>
+<text x="499" y="283" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">with costs</text>
+<circle cx="636" cy="150" r="24" fill="#6d38d6"/>
+<text x="636" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">4</text>
+<rect x="572" y="194" width="128" height="128" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="636" y="222" font-size="15" fill="#6d38d6" font-weight="750" text-anchor="middle">Calibrate</text>
+<text x="636" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">Only then show a</text>
+<text x="636" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">probability</text>
+<circle cx="773" cy="150" r="24" fill="#b4610f"/>
+<text x="773" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">5</text>
+<rect x="709" y="194" width="128" height="128" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="773" y="222" font-size="15" fill="#b4610f" font-weight="750" text-anchor="middle">Live alerts</text>
+<text x="773" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">Attach a real</text>
+<text x="773" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">feed to the</text>
+<text x="773" y="283" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">monitor</text>
+<circle cx="910" cy="150" r="24" fill="#b4610f"/>
+<text x="910" y="156" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">6</text>
+<rect x="846" y="194" width="128" height="128" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="910" y="222" font-size="15" fill="#b4610f" font-weight="750" text-anchor="middle">Deploy</text>
+<text x="910" y="247" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">Schedule, logs</text>
+<text x="910" y="265" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">and failure</text>
+<text x="910" y="283" font-size="13.5" fill="#16203a" font-weight="400" text-anchor="middle">alerts</text>
+<text x="500" y="366" font-size="15" fill="#bd2c2c" font-weight="650" text-anchor="middle">If step 3 finds no edge after costs, the honest result is to stop there.</text>
+<text x="500" y="415" font-size="12" fill="#56607a" font-weight="400" text-anchor="middle">© 2026 Satender Kumar · QQQ &amp; SPY Options Intelligence · All rights reserved</text>
+</svg>

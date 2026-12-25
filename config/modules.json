@@ -1,0 +1,965 @@
+{
+ "_note": "All 120 modules of the owner's specification. code = tested Python used by the pipeline or ready to use. partial = the formula or rule is tested, but its data, fitting or live feed is missing. agent = done by the AI agent through connectors. designed = not built.",
+ "modules": [
+  {
+   "id": "M00",
+   "name": "Exchange calendar",
+   "group": "Setup and access",
+   "status": "agent",
+   "code": null,
+   "note": "Trading calendar"
+  },
+  {
+   "id": "M01",
+   "name": "MCP discovery",
+   "group": "Setup and access",
+   "status": "agent",
+   "code": null,
+   "note": "Connector discovery"
+  },
+  {
+   "id": "M02",
+   "name": "Watchlist extraction",
+   "group": "Setup and access",
+   "status": "agent",
+   "code": null,
+   "note": "Watchlist names read"
+  },
+  {
+   "id": "M03",
+   "name": "Instrument normalization",
+   "group": "Setup and access",
+   "status": "code",
+   "code": "adapters.moomoo_bars",
+   "note": ""
+  },
+  {
+   "id": "M04",
+   "name": "Entitlements",
+   "group": "Setup and access",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M05",
+   "name": "Session and timestamps",
+   "group": "Setup and access",
+   "status": "code",
+   "code": "structure.resample",
+   "note": ""
+  },
+  {
+   "id": "M06",
+   "name": "Underlying prices",
+   "group": "Prices and futures",
+   "status": "code",
+   "code": "adapters.tradingview_bars",
+   "note": ""
+  },
+  {
+   "id": "M07",
+   "name": "Quotes, depth and spread",
+   "group": "Prices and futures",
+   "status": "code",
+   "code": "market.quote",
+   "note": ""
+  },
+  {
+   "id": "M08",
+   "name": "Overnight and premarket activity",
+   "group": "Prices and futures",
+   "status": "agent",
+   "code": null,
+   "note": "Extended-hours bars"
+  },
+  {
+   "id": "M09",
+   "name": "Multi-timeframe OHLCV",
+   "group": "Prices and futures",
+   "status": "code",
+   "code": "structure.read_structure",
+   "note": ""
+  },
+  {
+   "id": "M10",
+   "name": "Historical reference levels",
+   "group": "Prices and futures",
+   "status": "code",
+   "code": "levels.level_score",
+   "note": ""
+  },
+  {
+   "id": "M11",
+   "name": "Opening gaps",
+   "group": "Prices and futures",
+   "status": "code",
+   "code": "market.gap",
+   "note": ""
+  },
+  {
+   "id": "M12",
+   "name": "Index futures",
+   "group": "Prices and futures",
+   "status": "agent",
+   "code": null,
+   "note": "ES and NQ quotes"
+  },
+  {
+   "id": "M13",
+   "name": "Futures basis and rollover",
+   "group": "Prices and futures",
+   "status": "partial",
+   "code": "market.futures_basis",
+   "note": "Formula only"
+  },
+  {
+   "id": "M14",
+   "name": "Index constituent contributions",
+   "group": "Macro and cross-asset",
+   "status": "partial",
+   "code": "market.index_contribution",
+   "note": "Formula only"
+  },
+  {
+   "id": "M15",
+   "name": "Sector rotation",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Sector ETF quotes"
+  },
+  {
+   "id": "M16",
+   "name": "Market breadth",
+   "group": "Macro and cross-asset",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M17",
+   "name": "Volatility indices",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "VIX and VXN; VIX1D missing"
+  },
+  {
+   "id": "M18",
+   "name": "Volatility futures",
+   "group": "Macro and cross-asset",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M19",
+   "name": "Treasury and real yields",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Nominal yields only; real yields missing"
+  },
+  {
+   "id": "M20",
+   "name": "Treasury futures and bonds",
+   "group": "Macro and cross-asset",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M21",
+   "name": "Credit conditions",
+   "group": "Macro and cross-asset",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M22",
+   "name": "Dollar and currencies",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "DXY and major pairs"
+  },
+  {
+   "id": "M23",
+   "name": "Precious metals",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Gold and silver quotes"
+  },
+  {
+   "id": "M24",
+   "name": "Energy",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Oil quotes"
+  },
+  {
+   "id": "M25",
+   "name": "International markets",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Index quotes"
+  },
+  {
+   "id": "M26",
+   "name": "Cryptocurrency",
+   "group": "Macro and cross-asset",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M27",
+   "name": "Economic indicators",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Releases, actual against forecast"
+  },
+  {
+   "id": "M28",
+   "name": "Monetary policy and liquidity",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "Policy rate and hike odds"
+  },
+  {
+   "id": "M29",
+   "name": "Economic calendar",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "US calendar"
+  },
+  {
+   "id": "M30",
+   "name": "News and catalysts",
+   "group": "Macro and cross-asset",
+   "status": "agent",
+   "code": null,
+   "note": "News search with dated sources"
+  },
+  {
+   "id": "M31",
+   "name": "Option contract identity",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "adapters.occ_symbol",
+   "note": ""
+  },
+  {
+   "id": "M32",
+   "name": "Options chains",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "adapters.moomoo_chain",
+   "note": ""
+  },
+  {
+   "id": "M33",
+   "name": "Option premiums",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "options.exit_bid",
+   "note": ""
+  },
+  {
+   "id": "M34",
+   "name": "Option OHLCV and VWAP",
+   "group": "Options chain and positioning",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M35",
+   "name": "Intrinsic and extrinsic value",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "options.intrinsic",
+   "note": ""
+  },
+  {
+   "id": "M36",
+   "name": "Primary Greeks",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "options.delta",
+   "note": ""
+  },
+  {
+   "id": "M37",
+   "name": "Advanced Greeks",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "options.advanced_greeks",
+   "note": ""
+  },
+  {
+   "id": "M38",
+   "name": "Implied volatility",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "options.implied_volatility",
+   "note": ""
+  },
+  {
+   "id": "M39",
+   "name": "Volume and open interest",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.volume_to_oi",
+   "note": ""
+  },
+  {
+   "id": "M40",
+   "name": "Put/call ratios",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.put_call_ratio",
+   "note": ""
+  },
+  {
+   "id": "M41",
+   "name": "Moneyness distribution",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "options.log_moneyness",
+   "note": ""
+  },
+  {
+   "id": "M42",
+   "name": "Strike concentration",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.strike_concentration",
+   "note": ""
+  },
+  {
+   "id": "M43",
+   "name": "Gross gamma exposure",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.gross_gex",
+   "note": ""
+  },
+  {
+   "id": "M44",
+   "name": "Signed positioning scenarios",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.signed_gex",
+   "note": "Dealer signs are assumed"
+  },
+  {
+   "id": "M45",
+   "name": "Advanced exposures",
+   "group": "Options chain and positioning",
+   "status": "partial",
+   "code": "exposure.vanna_charm_exposure",
+   "note": "Formula only; dealer signs are assumed"
+  },
+  {
+   "id": "M46",
+   "name": "Gamma flip and walls",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.gamma_flip",
+   "note": ""
+  },
+  {
+   "id": "M47",
+   "name": "Max pain",
+   "group": "Options chain and positioning",
+   "status": "code",
+   "code": "exposure.max_pain",
+   "note": ""
+  },
+  {
+   "id": "M48",
+   "name": "Historical and realized volatility",
+   "group": "Volatility and flow",
+   "status": "code",
+   "code": "volatility.realized",
+   "note": ""
+  },
+  {
+   "id": "M49",
+   "name": "Forecast volatility",
+   "group": "Volatility and flow",
+   "status": "partial",
+   "code": "volatility.garch_variance",
+   "note": "Formula only; parameters are not fitted"
+  },
+  {
+   "id": "M50",
+   "name": "IV rank and percentile",
+   "group": "Volatility and flow",
+   "status": "partial",
+   "code": "volatility.iv_rank",
+   "note": "Formula only; needs IV history"
+  },
+  {
+   "id": "M51",
+   "name": "Variance risk premium",
+   "group": "Volatility and flow",
+   "status": "partial",
+   "code": "volatility.variance_risk_premium",
+   "note": "Formula only"
+  },
+  {
+   "id": "M52",
+   "name": "Volatility skew",
+   "group": "Volatility and flow",
+   "status": "code",
+   "code": "volatility.skew",
+   "note": ""
+  },
+  {
+   "id": "M53",
+   "name": "Volatility surface",
+   "group": "Volatility and flow",
+   "status": "partial",
+   "code": "volatility.svi",
+   "note": "SVI formula only; no surface is fitted"
+  },
+  {
+   "id": "M54",
+   "name": "Time-and-sales",
+   "group": "Volatility and flow",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M55",
+   "name": "Trade classification",
+   "group": "Volatility and flow",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M56",
+   "name": "Premium flow",
+   "group": "Volatility and flow",
+   "status": "partial",
+   "code": "market.signed_premium_flow",
+   "note": "Formula only; needs classified trades"
+  },
+  {
+   "id": "M57",
+   "name": "Delta flow",
+   "group": "Volatility and flow",
+   "status": "partial",
+   "code": "market.signed_delta_flow",
+   "note": "Formula only; needs classified trades"
+  },
+  {
+   "id": "M58",
+   "name": "Blocks and sweeps",
+   "group": "Volatility and flow",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M59",
+   "name": "Liquidity",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "validation.check_quote",
+   "note": ""
+  },
+  {
+   "id": "M60",
+   "name": "VWAP and volume profile",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "structure.volume_profile",
+   "note": ""
+  },
+  {
+   "id": "M61",
+   "name": "Market structure",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "structure.swings",
+   "note": ""
+  },
+  {
+   "id": "M62",
+   "name": "Support and resistance",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "levels.room_rule",
+   "note": ""
+  },
+  {
+   "id": "M63",
+   "name": "Opening scenarios",
+   "group": "Structure, pricing and entry",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M64",
+   "name": "European and American pricing",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "options.american_crr",
+   "note": ""
+  },
+  {
+   "id": "M65",
+   "name": "Dynamic premium repricing",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "options.reprice",
+   "note": ""
+  },
+  {
+   "id": "M66",
+   "name": "Expected movement",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "volatility.opening_expected_move",
+   "note": ""
+  },
+  {
+   "id": "M67",
+   "name": "Bayesian probability",
+   "group": "Structure, pricing and entry",
+   "status": "partial",
+   "code": "probability.bayes",
+   "note": "Formula only"
+  },
+  {
+   "id": "M68",
+   "name": "Monte Carlo simulation",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "probability.simulate",
+   "note": ""
+  },
+  {
+   "id": "M69",
+   "name": "First-passage probability",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "probability.touch",
+   "note": ""
+  },
+  {
+   "id": "M70",
+   "name": "Target-before-invalidation probability",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "probability.target_first",
+   "note": ""
+  },
+  {
+   "id": "M71",
+   "name": "Premium appreciation probability",
+   "group": "Structure, pricing and entry",
+   "status": "partial",
+   "code": "probability.premium_gain",
+   "note": "Formula only"
+  },
+  {
+   "id": "M72",
+   "name": "Expected value",
+   "group": "Structure, pricing and entry",
+   "status": "partial",
+   "code": "probability.expected_value",
+   "note": "Formula only"
+  },
+  {
+   "id": "M73",
+   "name": "Contract ranking",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "pipeline.analyse_instrument",
+   "note": ""
+  },
+  {
+   "id": "M74",
+   "name": "Entry premium optimization",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "options.maximum_entry",
+   "note": ""
+  },
+  {
+   "id": "M75",
+   "name": "Targets and opportunity expiration",
+   "group": "Structure, pricing and entry",
+   "status": "code",
+   "code": "levels.target_1",
+   "note": ""
+  },
+  {
+   "id": "M76",
+   "name": "Provider validation",
+   "group": "Validation and report",
+   "status": "code",
+   "code": "market.adaptive_tolerance",
+   "note": ""
+  },
+  {
+   "id": "M77",
+   "name": "Model uncertainty",
+   "group": "Validation and report",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M78",
+   "name": "Executive synthesis",
+   "group": "Validation and report",
+   "status": "code",
+   "code": "decision.decide",
+   "note": ""
+  },
+  {
+   "id": "M79",
+   "name": "PDF generation",
+   "group": "Validation and report",
+   "status": "code",
+   "code": "report.render.to_pdf",
+   "note": ""
+  },
+  {
+   "id": "M80",
+   "name": "Put-call parity",
+   "group": "Advanced option models",
+   "status": "code",
+   "code": "options.parity_gap",
+   "note": ""
+  },
+  {
+   "id": "M81",
+   "name": "Static arbitrage",
+   "group": "Advanced option models",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M82",
+   "name": "Synthetic forward",
+   "group": "Advanced option models",
+   "status": "code",
+   "code": "options.synthetic_forward",
+   "note": ""
+  },
+  {
+   "id": "M83",
+   "name": "Risk-neutral density",
+   "group": "Advanced option models",
+   "status": "partial",
+   "code": "volatility.risk_neutral_density",
+   "note": "Formula only"
+  },
+  {
+   "id": "M84",
+   "name": "Distribution moments and tails",
+   "group": "Advanced option models",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M85",
+   "name": "Straddle and strangle proxies",
+   "group": "Advanced option models",
+   "status": "code",
+   "code": "volatility.atm_straddle",
+   "note": ""
+  },
+  {
+   "id": "M86",
+   "name": "IV crush",
+   "group": "Advanced option models",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M87",
+   "name": "Theta decay curve",
+   "group": "Advanced option models",
+   "status": "code",
+   "code": "options.theta",
+   "note": ""
+  },
+  {
+   "id": "M88",
+   "name": "Dynamic gamma and delta",
+   "group": "Advanced option models",
+   "status": "code",
+   "code": "options.gamma",
+   "note": ""
+  },
+  {
+   "id": "M89",
+   "name": "Strike sensitivity",
+   "group": "Advanced option models",
+   "status": "code",
+   "code": "pipeline.analyse_instrument",
+   "note": ""
+  },
+  {
+   "id": "M90",
+   "name": "Dividends and early exercise",
+   "group": "Advanced option models",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M91",
+   "name": "Multipliers and adjusted contracts",
+   "group": "Advanced option models",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M92",
+   "name": "Expired option history",
+   "group": "Advanced option models",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M93",
+   "name": "Opening auction",
+   "group": "Session behaviour and operations",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M94",
+   "name": "Gap continuation and reversal",
+   "group": "Session behaviour and operations",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M95",
+   "name": "Intraday seasonality",
+   "group": "Session behaviour and operations",
+   "status": "code",
+   "code": "volatility.opening_share",
+   "note": ""
+  },
+  {
+   "id": "M96",
+   "name": "Complex orders",
+   "group": "Session behaviour and operations",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M97",
+   "name": "Live trigger state machine",
+   "group": "Session behaviour and operations",
+   "status": "partial",
+   "code": "decision.Monitor",
+   "note": "Tested on saved bars; no live feed is attached"
+  },
+  {
+   "id": "M98",
+   "name": "Deadline and PDF quality",
+   "group": "Session behaviour and operations",
+   "status": "code",
+   "code": "report.render.to_pdf",
+   "note": ""
+  },
+  {
+   "id": "M99",
+   "name": "Deterministic replay",
+   "group": "Session behaviour and operations",
+   "status": "code",
+   "code": "pipeline.analyse",
+   "note": "Same input gives the same output"
+  },
+  {
+   "id": "M100",
+   "name": "Source latency",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M101",
+   "name": "Quote staleness",
+   "group": "Data quality and audit",
+   "status": "partial",
+   "code": "decision.check_gates",
+   "note": "Checks the age you supply; no live feed is attached"
+  },
+  {
+   "id": "M102",
+   "name": "Consolidated and venue quotes",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M103",
+   "name": "Trade corrections",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M104",
+   "name": "Quote conditions",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M105",
+   "name": "Bid/ask/midpoint IV",
+   "group": "Data quality and audit",
+   "status": "code",
+   "code": "options.implied_volatility",
+   "note": "Works for any price; the pipeline uses the midpoint"
+  },
+  {
+   "id": "M106",
+   "name": "Spread distribution",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M107",
+   "name": "Expiration liquidity",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M108",
+   "name": "Relative contract volume",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M109",
+   "name": "Surface interpolation",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M110",
+   "name": "Spot–volatility dependence",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M111",
+   "name": "Event jumps",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M112",
+   "name": "Premium forecast intervals",
+   "group": "Data quality and audit",
+   "status": "code",
+   "code": "options.entry_range",
+   "note": ""
+  },
+  {
+   "id": "M113",
+   "name": "Simulation convergence",
+   "group": "Data quality and audit",
+   "status": "code",
+   "code": "probability.sampling_error",
+   "note": ""
+  },
+  {
+   "id": "M114",
+   "name": "Probability calibration",
+   "group": "Data quality and audit",
+   "status": "partial",
+   "code": "probability.calibration",
+   "note": "Metrics only; nothing is calibrated yet"
+  },
+  {
+   "id": "M115",
+   "name": "Model drift",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M116",
+   "name": "Duplicate alert suppression",
+   "group": "Data quality and audit",
+   "status": "partial",
+   "code": "decision.Monitor",
+   "note": "Tested on saved bars"
+  },
+  {
+   "id": "M117",
+   "name": "Connection recovery",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M118",
+   "name": "Snapshot lineage",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  },
+  {
+   "id": "M119",
+   "name": "Delivery and operational audit",
+   "group": "Data quality and audit",
+   "status": "designed",
+   "code": null,
+   "note": ""
+  }
+ ]
+}

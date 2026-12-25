@@ -1,0 +1,36 @@
+{
+ "_note": "Invented research notes for the demonstration. None of this is real news or real data.",
+ "summary": "A made-up market that shows how a finished report looks. Do not trade from it.",
+ "overview": ["Invented prices", "Invented options", "Invented news", "Real calculations"],
+ "macro": [
+  {"title": "FED & US RATES", "color": "blue", "rows": [["Fed funds", "Demo"], ["Next-meeting odds", "Demo"], ["Next meeting", "Demo"]], "note": "Put the policy rate and market odds here."},
+  {"title": "YIELDS & DOLLAR", "color": "purple", "rows": [["US 2-year", "Demo"], ["US 10-year", "Demo"], ["DXY", "Demo"]], "note": "Say what the change means for equities."},
+  {"title": "US EQUITIES", "color": "green", "rows": [["SPY", "See page 3"], ["QQQ", "See page 3"], ["Breadth", "Unavailable"]], "note": "Missing feeds are named, never filled in."},
+  {"title": "VOLATILITY & RISK", "color": "red", "rows": [["VIX", "Demo"], ["VIX1D", "Unavailable"], ["Semis", "Demo"]], "note": "List the one event that could gap the open."}
+ ],
+ "intermarket": [["Leader A", 1.3], ["Financials", 0.9], ["Leader B", 0.7], ["SPY fut.", 0.6], ["QQQ fut.", 0.4], ["Gold", 0.2], ["Dollar", -0.2], ["Semis", -0.5], ["Crude", -0.6]],
+ "calendar": [
+  ["08:30", "Inventories (demo)", "n/a", "n/a", "Pending", "Low"],
+  ["10:30", "Regional index (demo)", "n/a", "n/a", "Window", "Med"],
+  ["13:00", "Note auction (demo)", "n/a", "n/a", "After", "Med"]
+ ],
+ "calendar_note": "Last releases are summarised here with actual, forecast and surprise.",
+ "event_in_window": "10:30",
+ "feeds": [["Demo", "QQQ, SPY", "Synthetic", "16:00", "ESTIMATED", "Layout only"], ["Demo", "Options", "Synthetic", "16:00", "ESTIMATED", "Model priced"], ["None", "Pre-market", "—", "—", "UNAVAILABLE", "Recheck"]],
+ "ratings": null,
+ "bearish": [["Both", "Invented policy headline", "REPORTED"]],
+ "bullish": [["Both", "Invented trade headline", "REPORTED"]],
+ "unconfirmed": ["Pre-market high, low and gap", "Live option quotes and spreads", "A break of any trigger", "Order flow and market depth"],
+ "flow": {"QQQ": "n/a", "SPY": "n/a"},
+ "main_risk": "An invented headline gaps the open",
+ "evidence": {
+  "QQQ": {
+   "A01": [[35, -50], [30, 0], [20, -50], [15, 0]], "A02": [[35, -50], [25, 0], [25, 0], [15, -50]], "A03": [[30, 15], [25, 0], [25, 0], [20, 50]],
+   "A04": [[30, null], [25, 0], [25, 0], [20, null]], "A05": [[30, 0], [30, null], [20, 0], [20, null]], "A06": [[35, null], [25, 50], [25, 50], [15, null]],
+   "A07": [[35, 50], [25, 0], [25, -50], [15, null]], "A08": [[30, 50], [30, null], [25, null], [15, 0]], "A09": [[35, 0], [25, 0], [25, null], [15, 50]]},
+  "SPY": {
+   "A01": [[35, 0], [30, 0], [20, -50], [15, 0]], "A02": [[35, 0], [25, 0], [25, 50], [15, 0]], "A03": [[30, 30], [25, 0], [25, 50], [20, 50]],
+   "A04": [[30, null], [25, 0], [25, 50], [20, null]], "A05": [[30, 0], [30, null], [20, 0], [20, null]], "A06": [[35, null], [25, 50], [25, 50], [15, null]],
+   "A07": [[35, 100], [25, 50], [25, 50], [15, null]], "A08": [[30, 0], [30, null], [25, null], [15, 0]], "A09": [[35, 50], [25, 50], [25, null], [15, 50]]}
+ }
+}

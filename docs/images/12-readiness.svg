@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 556" width="1000" height="556" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">What is built and what is not</title><desc id="d">Three columns: working code, AI agent steps and designed only.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}@media (prefers-reduced-motion:reduce){.flow{display:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="554" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">What is real today</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Three honest columns. Nothing in the last one exists yet.</text>
+<rect x="32" y="100" width="300" height="330" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="182" y="130" font-size="14.5" fill="#23803d" font-weight="750" text-anchor="middle">WORKING CODE</text>
+<text x="50" y="164" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="164" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">131 formulas</text>
+<text x="50" y="197" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="197" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Data checks and adapters</text>
+<text x="50" y="230" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="230" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Levels, triggers, targets, stop</text>
+<text x="50" y="263" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="263" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Premium and maximum entry</text>
+<text x="50" y="296" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="296" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Nine-to-three-to-one score maths</text>
+<text x="50" y="329" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="329" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Gates and one final decision</text>
+<text x="50" y="362" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="362" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Monitor rules on saved bars</text>
+<text x="50" y="395" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">✓</text>
+<text x="74" y="395" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Seven-page PDF report</text>
+<rect x="350" y="100" width="300" height="330" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="500" y="130" font-size="14.5" fill="#2f5be0" font-weight="750" text-anchor="middle">AI AGENT, ONE RUN AT A TIME</text>
+<text x="368" y="164" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">✓</text>
+<text x="392" y="164" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Calls Moomoo, TradingView, IBKR</text>
+<text x="368" y="197" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">✓</text>
+<text x="392" y="197" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Reads news, calendar and rates</text>
+<text x="368" y="230" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">✓</text>
+<text x="392" y="230" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Scores each analyst&#x27;s evidence</text>
+<text x="368" y="263" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">✓</text>
+<text x="392" y="263" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Writes the short notes</text>
+<text x="368" y="296" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">✓</text>
+<text x="392" y="296" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Needs an AI app with connectors</text>
+<text x="368" y="329" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">✓</text>
+<text x="392" y="329" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Run once, for 28 Dec 2026</text>
+<rect x="668" y="100" width="300" height="330" rx="10" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
+<text x="818" y="130" font-size="14.5" fill="#4a5670" font-weight="750" text-anchor="middle">DESIGNED ONLY</text>
+<text x="686" y="164" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="164" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Automatic data collector</text>
+<text x="686" y="197" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="197" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Live price feed and alerts</text>
+<text x="686" y="230" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="230" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Daily 09:10 ET schedule</text>
+<text x="686" y="263" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="263" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Nine separate AI agents</text>
+<text x="686" y="296" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="296" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Database and result history</text>
+<text x="686" y="329" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="329" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Calibrated win probability</text>
+<text x="686" y="362" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="362" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Volatility surface, flow, depth</text>
+<text x="686" y="395" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">○</text>
+<text x="710" y="395" font-size="14.5" fill="#16203a" font-weight="400" text-anchor="start">Cloud deployment</text>
+<rect x="32" y="448" width="936" height="56" rx="10" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.5"/>
+<text x="500" y="472" font-size="16" fill="#bd2c2c" font-weight="750" text-anchor="middle">QUANTITATIVE EDGE NOT ESTABLISHED</text>
+<text x="500" y="493" font-size="14" fill="#16203a" font-weight="400" text-anchor="middle">The formulas are tested. Whether the trades make money has not been tested.</text>
+<text x="500" y="545" font-size="12" fill="#56607a" font-weight="400" text-anchor="middle">© 2026 Satender Kumar · QQQ &amp; SPY Options Intelligence · All rights reserved</text>
+</svg>

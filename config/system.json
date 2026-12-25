@@ -1,0 +1,344 @@
+{
+ "name": "OPEN OIS",
+ "full_name": "QQQ & SPY Options Intelligence",
+ "version": "1.0.0",
+ "owner": "Satender Kumar",
+ "_status": "code = tested Python in this repository. agent = done by an AI agent through connectors, following the master prompt. partial = some of it is built. designed = documented only.",
+ "layers": [
+  {
+   "id": "L01",
+   "name": "Owner",
+   "job": "Sets the instruments, the session and the limits",
+   "input": "Your settings",
+   "output": "Run order",
+   "status": "agent"
+  },
+  {
+   "id": "L02",
+   "name": "Connectors",
+   "job": "Reads market data through MCP, read-only",
+   "input": "Moomoo, TradingView, IBKR, news",
+   "output": "Raw responses",
+   "status": "agent"
+  },
+  {
+   "id": "L03",
+   "name": "Adapters",
+   "job": "Turns every feed into one shape",
+   "input": "Raw responses",
+   "output": "Clean bars and chains",
+   "status": "code"
+  },
+  {
+   "id": "L04",
+   "name": "Validation",
+   "job": "Finds old, partial or crossed data",
+   "input": "Clean data",
+   "output": "Quality score and flags",
+   "status": "code"
+  },
+  {
+   "id": "L05",
+   "name": "Formula engines",
+   "job": "Calculates every number once",
+   "input": "Valid data",
+   "output": "Indicators, Greeks, GEX, moves",
+   "status": "code"
+  },
+  {
+   "id": "L06",
+   "name": "Nine analysts",
+   "job": "Read separate parts of the evidence",
+   "input": "Scored evidence",
+   "output": "Nine scores",
+   "status": "partial"
+  },
+  {
+   "id": "L07",
+   "name": "Three managers and CEO score",
+   "job": "Combine the scores with fixed weights",
+   "input": "Nine scores",
+   "output": "One score, one bias",
+   "status": "code"
+  },
+  {
+   "id": "L08",
+   "name": "Entry engine",
+   "job": "Sets trigger, targets, stop and premium",
+   "input": "Levels and chain",
+   "output": "Four conditional plans",
+   "status": "code"
+  },
+  {
+   "id": "L09",
+   "name": "Gates",
+   "job": "Stops a plan that is not verified",
+   "input": "Plans and live checks",
+   "output": "One decision",
+   "status": "code"
+  },
+  {
+   "id": "L10",
+   "name": "Report",
+   "job": "Draws the seven pages",
+   "input": "One result file",
+   "output": "PDF and preview",
+   "status": "code"
+  },
+  {
+   "id": "L11",
+   "name": "Live monitor",
+   "job": "Follows a published plan bar by bar",
+   "input": "Completed 1-minute bars",
+   "output": "Alerts, never orders",
+   "status": "partial"
+  },
+  {
+   "id": "L12",
+   "name": "Learning",
+   "job": "Scores old forecasts and recalibrates",
+   "input": "Saved outcomes",
+   "output": "Tested probabilities",
+   "status": "designed"
+  }
+ ],
+ "analysts": [
+  {
+   "id": "A01",
+   "name": "Economics and monetary policy",
+   "question": "Do rates and releases help or hurt?",
+   "manager": "DM01",
+   "weight": 0.35
+  },
+  {
+   "id": "A02",
+   "name": "News and geopolitics",
+   "question": "Which confirmed event matters now?",
+   "manager": "DM01",
+   "weight": 0.3
+  },
+  {
+   "id": "A03",
+   "name": "Cross-asset",
+   "question": "Do futures, yields and leaders agree?",
+   "manager": "DM01",
+   "weight": 0.35
+  },
+  {
+   "id": "A04",
+   "name": "Options chain and pricing",
+   "question": "Which contract is fairly priced and liquid?",
+   "manager": "DM02",
+   "weight": 0.35
+  },
+  {
+   "id": "A05",
+   "name": "Derivatives exposure",
+   "question": "Where are the walls and the gamma flip?",
+   "manager": "DM02",
+   "weight": 0.3
+  },
+  {
+   "id": "A06",
+   "name": "Volatility and probability",
+   "question": "How far can price move before 11:30?",
+   "manager": "DM02",
+   "weight": 0.35
+  },
+  {
+   "id": "A07",
+   "name": "Market structure",
+   "question": "Is the trend up, down or sideways?",
+   "manager": "DM03",
+   "weight": 0.4
+  },
+  {
+   "id": "A08",
+   "name": "Liquidity and flow",
+   "question": "Is there real volume behind the move?",
+   "manager": "DM03",
+   "weight": 0.25
+  },
+  {
+   "id": "A09",
+   "name": "Strategy and premium",
+   "question": "Does the reward justify the premium?",
+   "manager": "DM03",
+   "weight": 0.35
+  }
+ ],
+ "managers": [
+  {
+   "id": "DM01",
+   "name": "Micro, macro and global",
+   "formula": "0.35 A01 + 0.30 A02 + 0.35 A03"
+  },
+  {
+   "id": "DM02",
+   "name": "Options and quantitative",
+   "formula": "0.35 A04 + 0.30 A05 + 0.35 A06"
+  },
+  {
+   "id": "DM03",
+   "name": "Intraday trading",
+   "formula": "0.40 A07 + 0.25 A08 + 0.35 A09"
+  }
+ ],
+ "ceo": "0.20 DM01 + 0.45 DM02 + 0.35 DM03",
+ "gates": [
+  {
+   "id": "session",
+   "name": "Session open",
+   "pass": "Inside 09:30 to 11:00 ET"
+  },
+  {
+   "id": "etf_quote",
+   "name": "Fresh ETF quote",
+   "pass": "2 seconds old or less"
+  },
+  {
+   "id": "option_quote",
+   "name": "Fresh option quote",
+   "pass": "3 seconds old or less"
+  },
+  {
+   "id": "trigger",
+   "name": "Trigger closed",
+   "pass": "A full 1-minute candle beyond the trigger"
+  },
+  {
+   "id": "structure",
+   "name": "VWAP and structure",
+   "pass": "Both agree with the side"
+  },
+  {
+   "id": "spread",
+   "name": "Spread",
+   "pass": "12% or less of the mid price"
+  },
+  {
+   "id": "event",
+   "name": "Event clear",
+   "pass": "No major release within 5 minutes"
+  },
+  {
+   "id": "premium",
+   "name": "Premium",
+   "pass": "Ask at or below the maximum"
+  },
+  {
+   "id": "tp2",
+   "name": "Target 2 reward",
+   "pass": "1.3R or more"
+  },
+  {
+   "id": "tp1",
+   "name": "Target 1 reward",
+   "pass": "1.3R or more (advice only)"
+  },
+  {
+   "id": "risk_budget",
+   "name": "Risk budget",
+   "pass": "You decide this; never calculated"
+  }
+ ],
+ "states": [
+  {
+   "id": "PUBLISHED",
+   "meaning": "The plan is written"
+  },
+  {
+   "id": "MONITORING",
+   "meaning": "Waiting for a close beyond the trigger"
+  },
+  {
+   "id": "WATCH",
+   "meaning": "Triggered, but something fails"
+  },
+  {
+   "id": "TRIGGERED",
+   "meaning": "Every entry check passes"
+  },
+  {
+   "id": "TRACKING",
+   "meaning": "Following targets and stop"
+  },
+  {
+   "id": "TARGET_1_REACHED",
+   "meaning": "The ETF reached target 1"
+  },
+  {
+   "id": "TARGET_2_REACHED",
+   "meaning": "The ETF reached target 2"
+  },
+  {
+   "id": "INVALIDATED",
+   "meaning": "The stop level was reached"
+  },
+  {
+   "id": "EXPIRED",
+   "meaning": "The entry window closed"
+  },
+  {
+   "id": "UNVERIFIED",
+   "meaning": "The data cannot prove what happened"
+  }
+ ],
+ "pages": [
+  {
+   "title": "Cover",
+   "shows": "Decision headline, dates, contents"
+  },
+  {
+   "title": "Macro and timeframes",
+   "shows": "Rates, calendar, eight timeframes"
+  },
+  {
+   "title": "Charts, volume and GEX",
+   "shows": "Candles, VWAP, gamma by strike"
+  },
+  {
+   "title": "Options chain",
+   "shows": "Both chains, four contracts, liquidity"
+  },
+  {
+   "title": "Scenarios",
+   "shows": "Numbered CALL and PUT paths"
+  },
+  {
+   "title": "Price maps",
+   "shows": "Ladders, levels, confluence, flow"
+  },
+  {
+   "title": "Trade plan",
+   "shows": "Four setups, gates, final verdict"
+  }
+ ],
+ "connectors": [
+  {
+   "name": "Moomoo",
+   "role": "Primary",
+   "gives": "Full-volume bars, option chain, Greeks, open interest, max pain, rate odds",
+   "finding": "Extended-hours and full-market volume confirmed"
+  },
+  {
+   "name": "TradingView",
+   "role": "Second",
+   "gives": "Daily bars, 27 cross-asset quotes, calendar, news, watchlists",
+   "finding": "Intraday volume covers only part of the market; not used for VWAP"
+  },
+  {
+   "name": "Interactive Brokers",
+   "role": "Cross-check",
+   "gives": "Contract search, option bid and ask, price history",
+   "finding": "Used for quotes only; account tools are never called"
+  },
+  {
+   "name": "Web news",
+   "role": "Confirmation",
+   "gives": "Dated reports of material events",
+   "finding": "Each item needs a source and date"
+  }
+ ],
+ "tests_note": "Run python -m unittest discover -s tests -t ."
+}

@@ -1,0 +1,922 @@
+{
+ "_note": "All 131 formulas of the owner's specification, each linked to tested code.",
+ "formulas": [
+  {
+   "id": "F01",
+   "name": "Simple return",
+   "group": "Prices and quotes",
+   "formula": "R = (Sₜ − Sₜ₋₁)/Sₜ₋₁",
+   "code": "market.simple_return"
+  },
+  {
+   "id": "F02",
+   "name": "Log return",
+   "group": "Prices and quotes",
+   "formula": "rₜ = ln(Sₜ/Sₜ₋₁)",
+   "code": "market.log_return"
+  },
+  {
+   "id": "F03",
+   "name": "Standardized signal",
+   "group": "Prices and quotes",
+   "formula": "Z = (x − HistoricalMean)/HistoricalSD",
+   "code": "market.z_score"
+  },
+  {
+   "id": "F04",
+   "name": "Correlation",
+   "group": "Prices and quotes",
+   "formula": "ρ = Cov(X,Y)/(σₓσᵧ)",
+   "code": "market.correlation"
+  },
+  {
+   "id": "F05",
+   "name": "Beta",
+   "group": "Prices and quotes",
+   "formula": "β = Cov(Rₓ,Rₘ)/Var(Rₘ)",
+   "code": "market.beta"
+  },
+  {
+   "id": "F06",
+   "name": "Economic surprise",
+   "group": "Prices and quotes",
+   "formula": "Zsurprise = (Actual − Consensus − HistoricalMeanSurprise)/HistoricalSurpriseSD",
+   "code": "market.economic_surprise"
+  },
+  {
+   "id": "F07",
+   "name": "Weighted index contribution",
+   "group": "Prices and quotes",
+   "formula": "IndexReturn ≈ Σ(wᵢrᵢ)",
+   "code": "market.index_contribution"
+  },
+  {
+   "id": "F08",
+   "name": "Futures basis",
+   "group": "Prices and quotes",
+   "formula": "Basis = FuturesPrice − ComparableSpotPrice",
+   "code": "market.futures_basis"
+  },
+  {
+   "id": "F09",
+   "name": "Gap",
+   "group": "Prices and quotes",
+   "formula": "Gap = PremarketPrice − PreviousClose; Gap% = 100 × Gap/PreviousClose",
+   "code": "market.gap"
+  },
+  {
+   "id": "F10",
+   "name": "Midpoint and spread",
+   "group": "Prices and quotes",
+   "formula": "Mid = (Bid + Ask)/2; Spread = Ask − Bid; RelativeSpread = Spread/Mid",
+   "code": "market.quote"
+  },
+  {
+   "id": "F11",
+   "name": "Intrinsic and extrinsic value",
+   "group": "Option value and Greeks",
+   "formula": "CALLIntrinsic = max(S−K,0); PUTIntrinsic = max(K−S,0); Extrinsic = Premium − Intrinsic",
+   "code": "options.extrinsic"
+  },
+  {
+   "id": "F12",
+   "name": "Moneyness",
+   "group": "Option value and Greeks",
+   "formula": "SpotLogMoneyness = ln(K/S); ForwardLogMoneyness = ln(K/F)",
+   "code": "options.log_moneyness"
+  },
+  {
+   "id": "F13",
+   "name": "Expiration clock",
+   "group": "Option value and Greeks",
+   "formula": "T = max(ExpirationValuationTimestampUTC − ValuationTimestampUTC,0)/31,536,000",
+   "code": "options.years_to_expiry"
+  },
+  {
+   "id": "F14",
+   "name": "Black–Scholes parameters",
+   "group": "Option value and Greeks",
+   "formula": "d1 = [ln(S/K)+(r−q+σ²/2)T]/(σ√T); d2 = d1−σ√T",
+   "code": "options.d1_d2"
+  },
+  {
+   "id": "F15",
+   "name": "European CALL",
+   "group": "Option value and Greeks",
+   "formula": "C = S exp(−qT)Φ(d1) − K exp(−rT)Φ(d2)",
+   "code": "options.european_call"
+  },
+  {
+   "id": "F16",
+   "name": "European PUT",
+   "group": "Option value and Greeks",
+   "formula": "P = K exp(−rT)Φ(−d2) − S exp(−qT)Φ(−d1)",
+   "code": "options.european_put"
+  },
+  {
+   "id": "F17",
+   "name": "American CRR pricing",
+   "group": "Option value and Greeks",
+   "formula": "u = exp(σ√Δt); d = 1/u; p = [exp((r−q)Δt)−d]/(u−d); V = max(Intrinsic, exp(−rΔt)[pVᵤ+(1−p)Vd])",
+   "code": "options.american_crr"
+  },
+  {
+   "id": "F18",
+   "name": "Implied volatility",
+   "group": "Option value and Greeks",
+   "formula": "Solve Price(σ) = ObservedPrice for σ",
+   "code": "options.implied_volatility"
+  },
+  {
+   "id": "F19",
+   "name": "Delta",
+   "group": "Option value and Greeks",
+   "formula": "CALLDelta = exp(−qT)Φ(d1); PUTDelta = exp(−qT)[Φ(d1)−1]",
+   "code": "options.delta"
+  },
+  {
+   "id": "F20",
+   "name": "Gamma",
+   "group": "Option value and Greeks",
+   "formula": "Γ = exp(−qT)φ(d1)/(Sσ√T)",
+   "code": "options.gamma"
+  },
+  {
+   "id": "F21",
+   "name": "Vega",
+   "group": "Option value and Greeks",
+   "formula": "ν = S exp(−qT)φ(d1)√T",
+   "code": "options.vega"
+  },
+  {
+   "id": "F22",
+   "name": "CALL theta",
+   "group": "Option value and Greeks",
+   "formula": "ΘCALL = −S exp(−qT)φ(d1)σ/(2√T) − rK exp(−rT)Φ(d2) + qS exp(−qT)Φ(d1)",
+   "code": "options.call_theta"
+  },
+  {
+   "id": "F23",
+   "name": "PUT theta",
+   "group": "Option value and Greeks",
+   "formula": "ΘPUT = −S exp(−qT)φ(d1)σ/(2√T) + rK exp(−rT)Φ(−d2) − qS exp(−qT)Φ(−d1)",
+   "code": "options.put_theta"
+  },
+  {
+   "id": "F24",
+   "name": "Rho",
+   "group": "Option value and Greeks",
+   "formula": "CALLRho = KT exp(−rT)Φ(d2); PUTRho = −KT exp(−rT)Φ(−d2)",
+   "code": "options.rho"
+  },
+  {
+   "id": "F25",
+   "name": "Premium repricing",
+   "group": "Option value and Greeks",
+   "formula": "ChangeV ≈ ΔChangeS + 0.5Γ(ChangeS)² + νChangeσ + ΘChangeTime + Vanna(ChangeS)(Changeσ) + 0.5Vomma(Changeσ)²",
+   "code": "options.premium_change"
+  },
+  {
+   "id": "F26",
+   "name": "Advanced Greeks",
+   "group": "Advanced Greeks and positioning",
+   "formula": "Vanna = ∂²V/(∂S∂σ); Charm = ∂Δ/∂t; Vomma = ∂²V/∂σ²; Speed = ∂Γ/∂S; Color = ∂Γ/∂t; Zomma = ∂Γ/∂σ; Veta = ∂Vega/∂t; Ultima = ∂Vomma/∂σ; DualDelta = ∂V/∂K; DualGamma = ∂²V/∂K²",
+   "code": "options.advanced_greeks"
+  },
+  {
+   "id": "F27",
+   "name": "Elasticity",
+   "group": "Advanced Greeks and positioning",
+   "formula": "Elasticity = ΔS/V",
+   "code": "options.elasticity"
+  },
+  {
+   "id": "F28",
+   "name": "Full premium repricing",
+   "group": "Advanced Greeks and positioning",
+   "formula": "Vh = PricingModel(Sh,K,T−h,σh,r,Dividends,ExerciseStyle)",
+   "code": "options.reprice"
+  },
+  {
+   "id": "F29",
+   "name": "European put-call parity",
+   "group": "Advanced Greeks and positioning",
+   "formula": "C−P = S exp(−qT)−K exp(−rT)",
+   "code": "options.parity_gap"
+  },
+  {
+   "id": "F30",
+   "name": "Synthetic forward",
+   "group": "Advanced Greeks and positioning",
+   "formula": "F = K+exp(rT)(C−P)",
+   "code": "options.synthetic_forward"
+  },
+  {
+   "id": "F31",
+   "name": "Expiration break-even",
+   "group": "Advanced Greeks and positioning",
+   "formula": "CALL = K+EntryPremium; PUT = K−EntryPremium",
+   "code": "options.expiry_break_even"
+  },
+  {
+   "id": "F32",
+   "name": "Put/call ratios",
+   "group": "Advanced Greeks and positioning",
+   "formula": "PCRVolume = TotalPutVolume/TotalCallVolume; PCROI = TotalPutOI/TotalCallOI",
+   "code": "exposure.put_call_ratio"
+  },
+  {
+   "id": "F33",
+   "name": "Volume and OI",
+   "group": "Advanced Greeks and positioning",
+   "formula": "VolumeOI = ContractVolume/ApplicableOI; ChangeOI = CurrentPublishedOI−PreviousPublishedOI",
+   "code": "exposure.volume_to_oi"
+  },
+  {
+   "id": "F34",
+   "name": "Premium turnover",
+   "group": "Advanced Greeks and positioning",
+   "formula": "Turnover = Σ(TradePrice×Quantity×Multiplier)",
+   "code": "exposure.premium_turnover"
+  },
+  {
+   "id": "F35",
+   "name": "Weighted strike",
+   "group": "Advanced Greeks and positioning",
+   "formula": "VolumeWeightedStrike = Σ(KᵢVolumeᵢ)/ΣVolumeᵢ; OIWeightedStrike = Σ(KᵢOIᵢ)/ΣOIᵢ",
+   "code": "exposure.weighted_strike"
+  },
+  {
+   "id": "F36",
+   "name": "Strike concentration",
+   "group": "Advanced Greeks and positioning",
+   "formula": "HHI = Σwᵢ²",
+   "code": "exposure.strike_concentration"
+  },
+  {
+   "id": "F37",
+   "name": "Gross GEX",
+   "group": "Advanced Greeks and positioning",
+   "formula": "GrossGEX = Σ[abs(Γᵢ)×OIᵢ×Mᵢ×S²×0.01]",
+   "code": "exposure.gross_gex"
+  },
+  {
+   "id": "F38",
+   "name": "Signed GEX scenario",
+   "group": "Advanced Greeks and positioning",
+   "formula": "SignedGEX = Σ[sᵢΓᵢOIᵢMᵢS²×0.01]",
+   "code": "exposure.signed_gex"
+  },
+  {
+   "id": "F39",
+   "name": "Dollar delta exposure",
+   "group": "Advanced Greeks and positioning",
+   "formula": "DEX = Σ(sᵢΔᵢOIᵢMᵢS)",
+   "code": "exposure.dollar_delta"
+  },
+  {
+   "id": "F40",
+   "name": "Vega and theta exposure",
+   "group": "Advanced Greeks and positioning",
+   "formula": "VEX = Σ(sᵢVegaᵢOIᵢMᵢ); TEX = Σ(sᵢThetaᵢOIᵢMᵢ)",
+   "code": "exposure.vega_theta_exposure"
+  },
+  {
+   "id": "F41",
+   "name": "Vanna and charm exposure",
+   "group": "Advanced Greeks and positioning",
+   "formula": "VannaExposure = Σ(sᵢVannaᵢOIᵢMᵢ); CharmExposure = Σ(sᵢCharmᵢOIᵢMᵢ)",
+   "code": "exposure.vanna_charm_exposure"
+  },
+  {
+   "id": "F42",
+   "name": "Gamma flip",
+   "group": "Advanced Greeks and positioning",
+   "formula": "Solve SignedGEX(S*) = 0",
+   "code": "exposure.gamma_flip"
+  },
+  {
+   "id": "F43",
+   "name": "Max pain",
+   "group": "Advanced Greeks and positioning",
+   "formula": "MaxPain = strike x that minimises Σ[CallOIᵢMᵢmax(x−Kᵢ,0) + PutOIᵢMᵢmax(Kᵢ−x,0)]",
+   "code": "exposure.max_pain"
+  },
+  {
+   "id": "F44",
+   "name": "Historical volatility",
+   "group": "Volatility and expected move",
+   "formula": "HV = StandardDeviation(DailyLogReturns)×√252",
+   "code": "volatility.historical_volatility"
+  },
+  {
+   "id": "F45",
+   "name": "Realized variance",
+   "group": "Volatility and expected move",
+   "formula": "RealizedVariance = Σrᵢ²; RealizedVolatility = √RealizedVariance",
+   "code": "volatility.realized"
+  },
+  {
+   "id": "F46",
+   "name": "Parkinson variance",
+   "group": "Volatility and expected move",
+   "formula": "Variance = Σ[ln(Hᵢ/Lᵢ)]²/(4N ln2)",
+   "code": "volatility.parkinson"
+  },
+  {
+   "id": "F47",
+   "name": "Garman–Klass variance",
+   "group": "Volatility and expected move",
+   "formula": "Variance = Mean{0.5[ln(H/L)]²−(2ln2−1)[ln(C/O)]²}",
+   "code": "volatility.garman_klass"
+  },
+  {
+   "id": "F48",
+   "name": "EWMA",
+   "group": "Volatility and expected move",
+   "formula": "σₜ² = λσₜ₋₁²+(1−λ)rₜ₋₁²",
+   "code": "volatility.ewma_variance"
+  },
+  {
+   "id": "F49",
+   "name": "GARCH",
+   "group": "Volatility and expected move",
+   "formula": "σₜ² = ω+αεₜ₋₁²+βσₜ₋₁²",
+   "code": "volatility.garch_variance"
+  },
+  {
+   "id": "F50",
+   "name": "IV rank",
+   "group": "Volatility and expected move",
+   "formula": "IVRank = 100×(CurrentIV−MinimumIV)/(MaximumIV−MinimumIV)",
+   "code": "volatility.iv_rank"
+  },
+  {
+   "id": "F51",
+   "name": "IV percentile",
+   "group": "Volatility and expected move",
+   "formula": "IVPercentile = 100×Count(HistoricalIV below CurrentIV)/N",
+   "code": "volatility.iv_percentile"
+  },
+  {
+   "id": "F52",
+   "name": "Variance risk premium",
+   "group": "Volatility and expected move",
+   "formula": "VRP = ImpliedVariance−ExpectedPhysicalRealizedVariance",
+   "code": "volatility.variance_risk_premium"
+  },
+  {
+   "id": "F53",
+   "name": "Forward variance",
+   "group": "Volatility and expected move",
+   "formula": "ForwardVariance = (σ₂²T₂−σ₁²T₁)/(T₂−T₁)",
+   "code": "volatility.forward_variance"
+  },
+  {
+   "id": "F54",
+   "name": "Volatility skew",
+   "group": "Volatility and expected move",
+   "formula": "RR25 = IV25CALL−IV25PUT; BF25 = (IV25CALL+IV25PUT)/2−IVATM",
+   "code": "volatility.skew"
+  },
+  {
+   "id": "F55",
+   "name": "Total variance",
+   "group": "Volatility and expected move",
+   "formula": "w(k,T) = σimp²(k,T)×T",
+   "code": "volatility.total_variance"
+  },
+  {
+   "id": "F56",
+   "name": "SVI",
+   "group": "Volatility and expected move",
+   "formula": "w(k) = a+b[ρ(k−m)+√((k−m)²+η²)]",
+   "code": "volatility.svi"
+  },
+  {
+   "id": "F57",
+   "name": "Standard expected move",
+   "group": "Volatility and expected move",
+   "formula": "ExpectedMove ≈ Sσ√T",
+   "code": "volatility.expected_move"
+  },
+  {
+   "id": "F58",
+   "name": "Opening-session variance profile",
+   "group": "Volatility and expected move",
+   "formula": "OpeningVarianceShare(h) = RealizedVarianceDuringOpeningHorizon(h)/TotalRegularSessionRealizedVariance",
+   "code": "volatility.opening_share"
+  },
+  {
+   "id": "F59",
+   "name": "Seasonality-adjusted opening expected move",
+   "group": "Volatility and expected move",
+   "formula": "ExpectedMoveOpening(h) = S×√[ForecastDailyRegularSessionVariance×OpeningVarianceShare(h)]",
+   "code": "volatility.opening_expected_move"
+  },
+  {
+   "id": "F60",
+   "name": "Opening variance fallback",
+   "group": "Volatility and expected move",
+   "formula": "If opening data is missing: OpeningVariance = one session × clock share, labelled an estimate",
+   "code": "volatility.opening_fallback"
+  },
+  {
+   "id": "F61",
+   "name": "ATM straddle proxy",
+   "group": "Volatility and expected move",
+   "formula": "ATMStraddle = ATMCALLPremium+ATMPUTPremium",
+   "code": "volatility.atm_straddle"
+  },
+  {
+   "id": "F62",
+   "name": "Risk-neutral density",
+   "group": "Volatility and expected move",
+   "formula": "fQ(K) = exp(rT)×∂²C/∂K²",
+   "code": "volatility.risk_neutral_density"
+  },
+  {
+   "id": "F63",
+   "name": "Physical directional probability",
+   "group": "Probability and scenarios",
+   "formula": "P(Sₜ>K) = Φ([ln(S₀/K)+(μ−σ²/2)T]/[σ√T])",
+   "code": "probability.probability_above"
+  },
+  {
+   "id": "F64",
+   "name": "Risk-neutral expiration probability",
+   "group": "Probability and scenarios",
+   "formula": "CALLITM = Φ(d2); PUTITM = Φ(−d2)",
+   "code": "probability.risk_neutral_itm"
+  },
+  {
+   "id": "F65",
+   "name": "Bayesian inference",
+   "group": "Probability and scenarios",
+   "formula": "P(H|E) = P(E|H)P(H)/P(E)",
+   "code": "probability.bayes"
+  },
+  {
+   "id": "F66",
+   "name": "Conditional historical frequency",
+   "group": "Probability and scenarios",
+   "formula": "P(Event|Regime) = Count(EventAndRegime)/Count(Regime)",
+   "code": "probability.conditional_frequency"
+  },
+  {
+   "id": "F67",
+   "name": "Monte Carlo underlying paths",
+   "group": "Probability and scenarios",
+   "formula": "Sₜ₊Δt = Sₜ exp[(μ−σ²/2)Δt+σ√ΔtZ]",
+   "code": "probability.simulate"
+  },
+  {
+   "id": "F68",
+   "name": "Target-touch probability",
+   "group": "Probability and scenarios",
+   "formula": "PTouch = PathsTouchingTargetBeforeDeadline/ValidPaths",
+   "code": "probability.touch"
+  },
+  {
+   "id": "F69",
+   "name": "Target-before-invalidation probability",
+   "group": "Probability and scenarios",
+   "formula": "PTargetFirst = PathsReachingTargetBeforeInvalidationAndDeadline/ValidPaths",
+   "code": "probability.target_first"
+  },
+  {
+   "id": "F70",
+   "name": "Time-limited premium appreciation probability",
+   "group": "Probability and scenarios",
+   "formula": "POP = PathsWithPositiveNetPremiumChange/ValidPaths",
+   "code": "probability.premium_gain"
+  },
+  {
+   "id": "F71",
+   "name": "Expected value",
+   "group": "Probability and scenarios",
+   "formula": "EV = Mean(NetHypotheticalOutcomes)",
+   "code": "probability.expected_value"
+  },
+  {
+   "id": "F72",
+   "name": "Monte Carlo sampling uncertainty",
+   "group": "Probability and scenarios",
+   "formula": "SE = √[p(1−p)/N]",
+   "code": "probability.sampling_error"
+  },
+  {
+   "id": "F73",
+   "name": "Probability calibration",
+   "group": "Probability and scenarios",
+   "formula": "Brier = Mean((PredictedProbability−Outcome)²); LogLoss = −Mean[y ln(p)+(1−y)ln(1−p)]; ECE = Σ[(BinCount/N)×abs(BinMeanProbability−BinObservedFrequency)]",
+   "code": "probability.calibration"
+  },
+  {
+   "id": "F74",
+   "name": "VWAP",
+   "group": "Structure and microstructure",
+   "formula": "VWAP = Σ(Price×Volume)/ΣVolume",
+   "code": "market.vwap"
+  },
+  {
+   "id": "F75",
+   "name": "Anchored VWAP",
+   "group": "Structure and microstructure",
+   "formula": "AVWAP = Σ(Price×Volume)/ΣVolume from the specified anchor.",
+   "code": "market.anchored_vwap"
+  },
+  {
+   "id": "F76",
+   "name": "Time-adjusted relative volume",
+   "group": "Structure and microstructure",
+   "formula": "RVOL = CurrentCumulativeVolume/HistoricalMeanCumulativeVolumeAtSameTime",
+   "code": "market.relative_volume"
+  },
+  {
+   "id": "F77",
+   "name": "True range",
+   "group": "Structure and microstructure",
+   "formula": "TR = max(High−Low,abs(High−PreviousClose),abs(Low−PreviousClose))",
+   "code": "market.true_range"
+  },
+  {
+   "id": "F78",
+   "name": "ATR",
+   "group": "Structure and microstructure",
+   "formula": "ATR = WilderSmoothedAverage(TR)",
+   "code": "market.atr"
+  },
+  {
+   "id": "F79",
+   "name": "EMA",
+   "group": "Structure and microstructure",
+   "formula": "EMAₜ = αPriceₜ+(1−α)EMAₜ₋₁; α = 2/(N+1)",
+   "code": "market.ema"
+  },
+  {
+   "id": "F80",
+   "name": "RSI",
+   "group": "Structure and microstructure",
+   "formula": "RSI = 100−100/(1+AverageGain/AverageLoss)",
+   "code": "market.rsi"
+  },
+  {
+   "id": "F81",
+   "name": "ADX",
+   "group": "Structure and microstructure",
+   "formula": "ADX = Wilder average of 100 × |DI⁺ − DI⁻|/(DI⁺ + DI⁻)",
+   "code": "market.adx"
+  },
+  {
+   "id": "F82",
+   "name": "Momentum",
+   "group": "Structure and microstructure",
+   "formula": "MomentumZ = (CurrentReturn−HistoricalMeanReturn)/HistoricalReturnSD",
+   "code": "market.momentum_z"
+  },
+  {
+   "id": "F83",
+   "name": "Relative strength",
+   "group": "Structure and microstructure",
+   "formula": "RelativeStrength = InstrumentReturn−BenchmarkReturn",
+   "code": "market.relative_strength"
+  },
+  {
+   "id": "F84",
+   "name": "Order-book imbalance",
+   "group": "Structure and microstructure",
+   "formula": "OBI = (BidSize−AskSize)/(BidSize+AskSize)",
+   "code": "market.order_book_imbalance"
+  },
+  {
+   "id": "F85",
+   "name": "Microprice",
+   "group": "Structure and microstructure",
+   "formula": "Microprice = (Ask×BidSize+Bid×AskSize)/(BidSize+AskSize)",
+   "code": "market.microprice"
+  },
+  {
+   "id": "F86",
+   "name": "Signed premium flow",
+   "group": "Structure and microstructure",
+   "formula": "SignedPremiumFlow = Σ(AggressorSign×TradePrice×Quantity×Multiplier)",
+   "code": "market.signed_premium_flow"
+  },
+  {
+   "id": "F87",
+   "name": "Signed delta flow",
+   "group": "Structure and microstructure",
+   "formula": "SignedDeltaFlow = Σ(AggressorSign×Delta×Quantity×Multiplier)",
+   "code": "market.signed_delta_flow"
+  },
+  {
+   "id": "F88",
+   "name": "Cumulative signed volume",
+   "group": "Structure and microstructure",
+   "formula": "CVD = Σ(AggressorSign×Quantity)",
+   "code": "market.cumulative_signed_volume"
+  },
+  {
+   "id": "F89",
+   "name": "Effective spread",
+   "group": "Structure and microstructure",
+   "formula": "EffectiveSpread = 2×AggressorSign×(TradePrice−ContemporaneousMidpoint)",
+   "code": "market.effective_spread"
+  },
+  {
+   "id": "F90",
+   "name": "Reference-level ranking",
+   "group": "Entry, targets and invalidation",
+   "formula": "LevelScore = 0.40ProximityScore + 0.35HistoricalReactionScore + 0.25IndependentConfluenceScore",
+   "code": "levels.level_score"
+  },
+  {
+   "id": "F91",
+   "name": "Historical opening ATR",
+   "group": "Entry, targets and invalidation",
+   "formula": "Average true range of opening one-minute bars over past sessions",
+   "code": "levels.opening_atr"
+  },
+  {
+   "id": "F92",
+   "name": "Opening confirmation buffer",
+   "group": "Entry, targets and invalidation",
+   "formula": "B = max(2×TickSize, 0.5×UnderlyingSpread, 0.20×HistoricalOpeningATR1m)",
+   "code": "levels.entry_buffer"
+  },
+  {
+   "id": "F93",
+   "name": "Buffer fallback",
+   "group": "Entry, targets and invalidation",
+   "formula": "Used when opening-bar history is missing; labelled UNCALIBRATED",
+   "code": "levels.buffer_fallback"
+  },
+  {
+   "id": "F94",
+   "name": "CALL breakout trigger",
+   "group": "Entry, targets and invalidation",
+   "formula": "CALLTrigger = SelectedResistance+B",
+   "code": "levels.call_trigger"
+  },
+  {
+   "id": "F95",
+   "name": "PUT breakdown trigger",
+   "group": "Entry, targets and invalidation",
+   "formula": "PUTTrigger = SelectedSupport−B",
+   "code": "levels.put_trigger"
+  },
+  {
+   "id": "F96",
+   "name": "CALL reclaim",
+   "group": "Entry, targets and invalidation",
+   "formula": "CALLReclaim = ReclaimedSupportOrVWAP+B",
+   "code": "levels.call_reclaim"
+  },
+  {
+   "id": "F97",
+   "name": "PUT rejection",
+   "group": "Entry, targets and invalidation",
+   "formula": "PUTRejection = RejectedResistanceOrVWAP−B",
+   "code": "levels.put_rejection"
+  },
+  {
+   "id": "F98",
+   "name": "Pullback zone",
+   "group": "Entry, targets and invalidation",
+   "formula": "PullbackZone = [ReferenceLevel−B, ReferenceLevel+B]",
+   "code": "levels.pullback_zone"
+  },
+  {
+   "id": "F99",
+   "name": "Directional displacement",
+   "group": "Entry, targets and invalidation",
+   "formula": "Displacement = Direction×(CurrentUnderlyingPrice−ActivationLevel); Direction = +1 for CALL.; Direction = −1 for PUT.",
+   "code": "levels.displacement"
+  },
+  {
+   "id": "F100",
+   "name": "Maximum chase distance",
+   "group": "Entry, targets and invalidation",
+   "formula": "MaximumChase = 0.25×ExpectedMoveForSelectedHoldingHorizon",
+   "code": "levels.maximum_chase"
+  },
+  {
+   "id": "F101",
+   "name": "Target 1",
+   "group": "Entry, targets and invalidation",
+   "formula": "Target1 = min(EntryUnderlying+0.5×ExpectedMove, NextValidatedResistance); Target1 = max(EntryUnderlying−0.5×ExpectedMove, NextValidatedSupport)",
+   "code": "levels.target_1"
+  },
+  {
+   "id": "F102",
+   "name": "Target 2",
+   "group": "Entry, targets and invalidation",
+   "formula": "Target2 = min(EntryUnderlying+ExpectedMove, NextRelevantUpperBarrier); Target2 = max(EntryUnderlying−ExpectedMove, NextRelevantLowerBarrier)",
+   "code": "levels.target_2"
+  },
+  {
+   "id": "F103",
+   "name": "Structural invalidation",
+   "group": "Entry, targets and invalidation",
+   "formula": "CALLInvalidation = RelevantSupportingStructure−InvalidationBuffer; PUTInvalidation = RelevantResistingStructure+InvalidationBuffer",
+   "code": "levels.invalidation"
+  },
+  {
+   "id": "F104",
+   "name": "Invalidation buffer",
+   "group": "Entry, targets and invalidation",
+   "formula": "InvalidationBuffer = max(EntryBuffer, 0.35×HistoricalOpeningATR1m)",
+   "code": "levels.invalidation_buffer"
+  },
+  {
+   "id": "F105",
+   "name": "Target premium",
+   "group": "Premiums and trade economics",
+   "formula": "TargetPremiumj = AmericanPricingModel(TargetUnderlyingj,K,RemainingTimej,ForecastIVj,r,Dividends)",
+   "code": "options.reprice"
+  },
+  {
+   "id": "F106",
+   "name": "Estimated executable exit bid",
+   "group": "Premiums and trade economics",
+   "formula": "EstimatedExitBid = max(TheoreticalPremium−EstimatedExitSpread/2,0)",
+   "code": "options.exit_bid"
+  },
+  {
+   "id": "F107",
+   "name": "Premium appreciation",
+   "group": "Premiums and trade economics",
+   "formula": "PremiumReturn% = 100×(ExitBid−EntryAsk−AdditionalPerShareCosts)/EntryAsk",
+   "code": "options.premium_return"
+  },
+  {
+   "id": "F108",
+   "name": "Maximum acceptable premium",
+   "group": "Premiums and trade economics",
+   "formula": "MaximumEntryPremium = (ConservativeTargetExitBid−AdditionalPerShareCosts)/(1+RequiredFractionalReturn)",
+   "code": "options.maximum_entry"
+  },
+  {
+   "id": "F109",
+   "name": "Reference opening ask",
+   "group": "Premiums and trade economics",
+   "formula": "ReferenceOpeningAsk = ModeledOpeningMidpoint+EstimatedOpeningSpread/2",
+   "code": "options.reference_ask"
+  },
+  {
+   "id": "F110",
+   "name": "Minimum indicative premium",
+   "group": "Premiums and trade economics",
+   "formula": "MinimumIndicativePremium = max(ValidTickSize,ReferenceOpeningAsk−PremiumUncertaintyAllowance)",
+   "code": "options.minimum_indicative"
+  },
+  {
+   "id": "F111",
+   "name": "Acceptable entry range",
+   "group": "Premiums and trade economics",
+   "formula": "EntryRange = [MinimumIndicativePremium,MaximumEntryPremium]",
+   "code": "options.entry_range"
+  },
+  {
+   "id": "F112",
+   "name": "Modeled favorable premium movement",
+   "group": "Premiums and trade economics",
+   "formula": "W = TargetExitBid−EntryAsk−AdditionalCosts",
+   "code": "options.favorable_move"
+  },
+  {
+   "id": "F113",
+   "name": "Modeled adverse premium movement",
+   "group": "Premiums and trade economics",
+   "formula": "L = EntryAsk−EstimatedInvalidationExitBid+AdditionalCosts",
+   "code": "options.adverse_move"
+  },
+  {
+   "id": "F114",
+   "name": "Target-to-invalidation efficiency",
+   "group": "Premiums and trade economics",
+   "formula": "EfficiencyRatio = W/L",
+   "code": "options.efficiency"
+  },
+  {
+   "id": "F115",
+   "name": "Binary break-even probability",
+   "group": "Premiums and trade economics",
+   "formula": "PBE = (GrossLoss+FixedCost)/(GrossWin+GrossLoss)",
+   "code": "options.break_even_probability"
+  },
+  {
+   "id": "F116",
+   "name": "Net expected premium efficiency",
+   "group": "Premiums and trade economics",
+   "formula": "NetEfficiency = [ExpectedExitBid−EntryAsk−AdditionalCosts]/EntryAsk",
+   "code": "options.net_efficiency"
+  },
+  {
+   "id": "F117",
+   "name": "Absolute discrepancy",
+   "group": "Provider cross-checks",
+   "formula": "Dabs = abs(PriceA−PriceB)",
+   "code": "market.absolute_discrepancy"
+  },
+  {
+   "id": "F118",
+   "name": "Relative discrepancy",
+   "group": "Provider cross-checks",
+   "formula": "Drel = Dabs/abs(ReferencePrice)",
+   "code": "market.relative_discrepancy"
+  },
+  {
+   "id": "F119",
+   "name": "Basis-point discrepancy",
+   "group": "Provider cross-checks",
+   "formula": "Dbps = 10,000×Drel",
+   "code": "market.bps_discrepancy"
+  },
+  {
+   "id": "F120",
+   "name": "Spread-normalized discrepancy",
+   "group": "Provider cross-checks",
+   "formula": "Dspread = Dabs/max(ComparableSpread,TickSize)",
+   "code": "market.spread_discrepancy"
+  },
+  {
+   "id": "F121",
+   "name": "Median absolute deviation",
+   "group": "Provider cross-checks",
+   "formula": "MAD = median(abs(xᵢ−median(x)))",
+   "code": "market.mad"
+  },
+  {
+   "id": "F122",
+   "name": "Robust Z-score",
+   "group": "Provider cross-checks",
+   "formula": "RobustZ = 0.67449×(x−median(x))/MAD",
+   "code": "market.robust_z"
+  },
+  {
+   "id": "F123",
+   "name": "Adaptive tolerance",
+   "group": "Provider cross-checks",
+   "formula": "Tolerance = max(2×TickSize,1.5×ComparableSpread,3×HistoricalDiscrepancySD)",
+   "code": "market.adaptive_tolerance"
+  },
+  {
+   "id": "F124",
+   "name": "Signal score",
+   "group": "Decision and scoring",
+   "formula": "SignalScore = 100×tanh(Z/2)",
+   "code": "decision.signal_score"
+  },
+  {
+   "id": "F125",
+   "name": "Analyst score",
+   "group": "Decision and scoring",
+   "formula": "AnalystScore = Σ(AvailableWeight×SignalScore)/ΣAvailableWeights",
+   "code": "decision.analyst_score"
+  },
+  {
+   "id": "F126",
+   "name": "Executive score",
+   "group": "Decision and scoring",
+   "formula": "ExecutiveScore = 0.20D1+0.45D2+0.35D3",
+   "code": "decision.executive_score"
+  },
+  {
+   "id": "F127",
+   "name": "Forecast mean absolute error",
+   "group": "Decision and scoring",
+   "formula": "ForecastMAE = Mean(abs(Forecast−Observation))",
+   "code": "probability.mae"
+  },
+  {
+   "id": "F128",
+   "name": "Forecast root mean square error",
+   "group": "Decision and scoring",
+   "formula": "ForecastRMSE = √Mean((Forecast−Observation)²)",
+   "code": "probability.rmse"
+  },
+  {
+   "id": "F129",
+   "name": "Forecast bias",
+   "group": "Decision and scoring",
+   "formula": "ForecastBias = Mean(Forecast−Observation)",
+   "code": "probability.bias"
+  },
+  {
+   "id": "F130",
+   "name": "Maximum favourable excursion",
+   "group": "Decision and scoring",
+   "formula": "MaximumFavorableExcursion = max(favourable move from entry), 0 or more",
+   "code": "probability.favorable_excursion"
+  },
+  {
+   "id": "F131",
+   "name": "Maximum adverse excursion",
+   "group": "Decision and scoring",
+   "formula": "MaximumAdverseExcursion = max(adverse move from entry), 0 or more",
+   "code": "probability.adverse_excursion"
+  }
+ ]
+}

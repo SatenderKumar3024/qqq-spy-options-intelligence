@@ -1,0 +1,16 @@
+{
+ "_note": "Every value is a PROVISIONAL research default, not a tested rule.",
+ "entry_window_et": ["09:30", "11:30"],
+ "entry_cutoff_et": "11:00",
+ "mandatory_exit": null,
+ "event_pause_minutes": 5,
+ "delta_range": [0.40, 0.70],
+ "spread_preferred": 0.08,
+ "spread_max": 0.12,
+ "minimum_reward_risk": 1.3,
+ "target_return": 0.20,
+ "etf_quote_max_age_s": 2,
+ "option_quote_max_age_s": 3,
+ "paths": 20000,
+ "seed": 20261228
+}
